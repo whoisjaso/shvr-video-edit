@@ -1,0 +1,96 @@
+{
+ "name": "That 1 Painter",
+ "site": "https://that1painter.com",
+ "mode": "dark",
+ "logo": "logo_white.png",
+ "colors": {
+  "bg_top": [
+   14,
+   36,
+   70
+  ],
+  "bg_bottom": [
+   7,
+   21,
+   44
+  ],
+  "glow": [
+   22,
+   70,
+   130
+  ],
+  "ink": [
+   255,
+   255,
+   255
+  ],
+  "muted": [
+   160,
+   178,
+   204
+  ],
+  "accent": [
+   20,
+   139,
+   230
+  ],
+  "accent_ink": [
+   255,
+   255,
+   255
+  ],
+  "mark": [
+   20,
+   139,
+   230
+  ],
+  "line": [
+   34,
+   54,
+   88
+  ],
+  "paper": [
+   9,
+   24,
+   48
+  ],
+  "dot_done": [
+   96,
+   120,
+   156
+  ],
+  "dot_next": [
+   36,
+   56,
+   90
+  ],
+  "shadow": [
+   0,
+   0,
+   0
+  ]
+ },
+ "fonts": {
+  "hero": [
+   "Montserrat.ttf",
+   "ExtraBold"
+  ],
+  "heading": [
+   "Montserrat.ttf",
+   "Bold"
+  ],
+  "body": [
+   "DMSans.ttf",
+   "Regular"
+  ],
+  "label": [
+   "DMSans.ttf",
+   "Medium"
+  ]
+ },
+ "accent_last_word": true,
+ "card_glow": true,
+ "radius": 12,
+ "show_shvr": true,
+ "source": "that1painter.com 2026-12-02: blue #148BE6, navy #07152C; site fonts Proxima Nova + TT Commons Pro (commercial) -> Montserrat + DM Sans (OFL)"
+}

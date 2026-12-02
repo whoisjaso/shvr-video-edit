@@ -19,15 +19,21 @@ Before any render leaves this machine:
 - Use screenshots only. Never use a live store's saved data, exports or logins to build a tutorial.
 - Nothing goes to a franchise owner until Jason has watched it. Set `review.jason_watched` to true only after he has.
 
-## 3. Look (from the website standard: calm, one face, one accent)
-- Light background (soft vertical gradient), ink text, one accent (orange, the same as the highlight boxes). Values: `style.json`.
+## 3. Look (the brand's own: colours, logo, type)
+- **On brand** (Jason, 2026-12-02): every tutorial is dressed in a brand kit from `brand/<slug>/theme.json`: the brand's real logo,
+  its site colours and its type (an OFL twin where the site's font is commercial). SHVR's kit is the default; the franchise brands that
+  run on SHVR each have one (That 1 Painter, Pink's, Monty's, Action Exteriors, EleFence, Garage Up, ResiBrands). Pick the kit of the
+  franchise the viewer works for (`"brand_kit"` in tutorial.json, or `--brand`). Kits and sources: `brand/README.md`.
+- SHVR kit: near-black #060B0E with a soft teal glow from above, white type, teal accent #5CBDB9 (the last word of the task title in
+  teal, like "payment." on shvr.app), Plus Jakarta Sans headings, Inter body, the white SHVR wordmark.
 - **Headings in title case** (Jason, 2026-11-25): every word of every heading starts with a capital: the task title on the title card and top bar, each step title, the done card ("How To Book A Job", "Click A Free Time On The Calendar"). The renderer does it, so write titles normally in tutorial.json. Detail lines and narration stay in sentence case.
-- One typeface: Inter. Step title SemiBold, detail line Regular, brand and cards Bold. Text is set by the renderer, never left baked
-  into the screenshot.
-- Top bar on every step: brand, task name (16:9) and "Step N of M" with progress dots.
-- The screen sits on one rounded card (22 px radius, soft shadow, 2 px hairline). The card never moves between steps.
-- Title card at the start (brand, task, "N steps"); done card at the end (check mark + what is now true).
-- No stats, logos or claims that are not on the screen. No prices in the text.
+- Text is set by the renderer, never left baked into the screenshot. The orange highlight boxes in the screenshots are recoloured to the
+  brand's mark colour.
+- Top bar on every step: brand logo, task name (16:9) and "Step N of M" with progress dots.
+- The screen sits on one rounded card (radius from the kit, soft shadow, 2 px hairline; dark kits add a faint accent glow). The card never moves between steps.
+- Title card at the start (logo, task, "N steps", a small SHVR mark under franchise kits); done card at the end (check mark, what is
+  now true, the logo).
+- No stats or claims that are not on the screen. No prices in the text.
 
 ## 4. Motion
 - Each step: the full screen first (about 1 s, long enough to read the title), then the camera eases in on the highlight, holds while
@@ -46,15 +52,24 @@ Before any render leaves this machine:
 - The narration says the same thing as the on-screen text, a little warmer. It never adds steps the screen does not show.
 - Each target's `at` (seconds into the step) is set to land about when the voice names that button.
 
-## 6. Sound
-- Click (Kenney mouse click, CC0) on every cursor press. Soft whoosh (house original) at each step change. A short confirmation chime
-  (Kenney, CC0) on the final click. Files in `sfx/`; levels in `style.json` (`sfx_db`).
+## 6. Sound (a cue on every beat, Jason 2026-12-02: "it needs to SFX just like anyother thing")
+| Beat | Sound | Level |
+|---|---|---|
+| Video opens | `intro_swell` + `logo_hit` | -12 / -11 dB |
+| Title text rises | `text_in` | -19 dB |
+| Step changes | `step_whoosh` (0.12 s early) | -13 dB |
+| Badge pops, step title rises | `badge_pop`, `text_in` | -16 / -19 dB |
+| Camera pushes in / pulls out | `zoom_in` (at push start), `zoom_out` | -17 / -20 dB |
+| Cursor clicks | `click` | -8 dB |
+| Done card, then the logo | `done_chime`, `logo_hit` | -9 / -11 dB |
+- Files in `sfx/`, levels in `style.json` (`sfx_db`). The click is Kenney's mouse click (CC0). Everything else is made for this repo
+  with ElevenLabs sound generation by `make_sfx.py` (owned; see `sfx/LICENSE.md`). Never put Epidemic or other licensed creator packs here.
 - Music: one calm track very low under the voice (`music_db` -18 under the voice before loudness normalisation). Default: Mixkit
   "Discover" (free licence, may not be redistributed as a file, so `fetch_assets.sh` downloads it). Optional: a tutorial can set
   `"music": null`.
 - Master -16 LUFS (spoken content on phones and laptops), true peak below -1.5 dBTP.
 
-## 7. Gates (run `python3 standard/gates.py tutorials/<topic>`)
+## 7. Gates (run `python3 standard/gates.py tutorials/<topic> [--brand <slug>]`)
 Both formats exist at 60/1 and the right size; loudness in range; no em dashes or dollar figures in the text; narration files match
 the steps; privacy notes recorded. Then a person watches both outputs with sound before Jason sees them.
 

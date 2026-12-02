@@ -1,0 +1,95 @@
+{
+ "name": "SHVR",
+ "site": "https://shvr.app",
+ "mode": "dark",
+ "logo": "logo_white_600.png",
+ "colors": {
+  "bg_top": [
+   9,
+   26,
+   30
+  ],
+  "bg_bottom": [
+   6,
+   11,
+   14
+  ],
+  "glow": [
+   16,
+   58,
+   60
+  ],
+  "ink": [
+   255,
+   255,
+   255
+  ],
+  "muted": [
+   150,
+   166,
+   174
+  ],
+  "accent": [
+   92,
+   189,
+   185
+  ],
+  "accent_ink": [
+   6,
+   11,
+   14
+  ],
+  "mark": [
+   42,
+   157,
+   151
+  ],
+  "line": [
+   34,
+   48,
+   54
+  ],
+  "paper": [
+   10,
+   17,
+   21
+  ],
+  "dot_done": [
+   88,
+   108,
+   116
+  ],
+  "dot_next": [
+   38,
+   52,
+   58
+  ],
+  "shadow": [
+   0,
+   0,
+   0
+  ]
+ },
+ "fonts": {
+  "hero": [
+   "PlusJakartaSans.ttf",
+   "ExtraBold"
+  ],
+  "heading": [
+   "PlusJakartaSans.ttf",
+   "Bold"
+  ],
+  "body": [
+   "Inter.ttf",
+   "Regular"
+  ],
+  "label": [
+   "Inter.ttf",
+   "Medium"
+  ]
+ },
+ "accent_last_word": true,
+ "card_glow": true,
+ "radius": 14,
+ "source": "shvr.app login page and pwa icon, 2026-12-02: bg #060B0E, accent teal #5CBDB9 ('payment.'), button #1A5A5A, icon #025D5B; Plus Jakarta Sans headings, Inter body"
+}

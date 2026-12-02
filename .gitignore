@@ -2,4 +2,5 @@ standard/fonts/*.ttf
 standard/music/*.mp3
 __pycache__/
 *.video.mp4
-tutorials/*/output/mix.wav
+tutorials/*/output/mix*.wav
+tutorials/*/stills/

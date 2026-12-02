@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Checks a tutorial before anyone sees it. usage: python3 standard/gates.py tutorials/<topic>
+"""Checks a tutorial before anyone sees it. usage: python3 standard/gates.py tutorials/<topic> [--brand <slug>]
 PASS/FAIL: both outputs exist at exactly 60/1 fps and the right size, loudness -16 LUFS (+/-1), true peak <= -1 dBTP, every step has
 a privacy decision recorded, no em dash or dollar figure in the on-screen text or narration, narration files match the steps.
 Then it prints the review state: nothing goes to a franchise owner until "review.jason_watched" is true."""
 import json, os, re, subprocess, sys
-TUT = sys.argv[1].rstrip("/"); cfg = json.load(open(os.path.join(TUT, "tutorial.json"))); slug = os.path.basename(TUT); fails = []
+TUT = sys.argv[1].rstrip("/"); BR = sys.argv[sys.argv.index("--brand") + 1] if "--brand" in sys.argv else None; cfg = json.load(open(os.path.join(TUT, "tutorial.json"))); slug = os.path.basename(TUT); fails = []
 def gate(name, ok, info=""): print(("PASS " if ok else "FAIL ") + name + (f"  ({info})" if info else "")); ok or fails.append(name)
 for fmt, (w, h) in (("16x9", (1920, 1080)), ("9x16", (1080, 1920))):
-    f = os.path.join(TUT, "output", f"{slug}_{fmt}.mp4")
+    own = cfg.get("brand_kit", "shvr"); f = os.path.join(TUT, "output", f"{slug}{'' if BR in (None, own) else '_' + BR}_{fmt}.mp4")
     if not os.path.exists(f): gate(f"{fmt} output exists", False, f); continue
     p = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=width,height,r_frame_rate", "-of", "csv=p=0", f]).decode().strip()
     gate(f"{fmt} is {w}x{h} at 60/1", p == f"{w},{h},60/1", p)

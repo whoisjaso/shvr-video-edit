@@ -1,25 +1,28 @@
 # shvr-video-edit
 
-Customer tutorial videos for SHVR: short narrated walkthroughs that show a staff member exactly where to click to finish one task.
-Private. Every tutorial follows [standard/STANDARD.md](standard/STANDARD.md).
+Customer tutorial videos for SHVR and the ResiBrands brands that run on it: short narrated, branded walkthroughs that show a staff member exactly where to click to finish one task.
+Private. Every tutorial follows [standard/STANDARD.md](standard/STANDARD.md); the Claude Code skill is [.claude/skills/shvr-tutorial](.claude/skills/shvr-tutorial/SKILL.md).
 
 ```
+.claude/skills/shvr-tutorial/  the skill: process, motion spec, sound map (loads automatically in this repo)
+brand/<slug>/             brand kits: logo, theme.json (colours, fonts, mode); see brand/README.md
 standard/                 the rules every tutorial follows, and the tools
   STANDARD.md             editing rules: privacy, look, motion, narration, sound, gates, hand-off
-  style.json              colours, voice settings, sound levels, loudness, formats
+  style.json              default brand kit, voice settings, sound levels, loudness, formats
   render_tutorial.py      tutorial.json + screenshots + narration -> 16:9 and 9:16 MP4 (60 fps)
   make_voice.py           narration lines -> vo/lineN.mp3 (ElevenLabs, voice "Sarah")
   detect.py               finds the screenshot area and the orange highlight boxes on each step image
   extract_frames.py       splits a walkthrough GIF into step images
   gates.py                checks a finished tutorial and prints its review state
-  fetch_assets.sh         downloads the font (Inter) and the music bed (not stored in git)
-  sfx/                    click, whoosh and done sounds (CC0 / house originals)
+  make_sfx.py             makes the sound set (ElevenLabs sound generation, owned)
+  fetch_assets.sh         downloads the brand fonts (OFL) and the music bed (not stored in git)
+  sfx/                    a sound for every beat (owned + Kenney CC0 click)
 tutorials/<topic>/        one folder per tutorial
   source/                 the step screenshots (stepN.png) and the original walkthrough
   tutorial.json           problem, steps, on-screen text, narration, click targets, privacy boxes, review state
   vo/                     narration (line0 = intro, lineN = step N)
   frames/                 the screenshots after the privacy blur (made by the renderer; check these)
-  output/                 <topic>_16x9.mp4 and <topic>_9x16.mp4
+  output/                 <topic>_16x9.mp4 and <topic>_9x16.mp4 (+ <topic>_<brand>_<fmt>.mp4 for other kits)
 ```
 
 ## Make a new tutorial (from a problem description and screenshots)
@@ -32,7 +35,8 @@ tutorials/<topic>/        one folder per tutorial
    and paste each step's `body` and `targets`. Write each step's `title` (short, imperative), `text` (one line of detail) and `say` (what the narrator says).
 5. **Narration.** `python3 standard/make_voice.py tutorials/<topic>`. Then set each target's `at` to when the voice names that button
    (`ffprobe` the line length if unsure).
-6. **Render.** `bash standard/fetch_assets.sh` once, then `python3 standard/render_tutorial.py tutorials/<topic> --format both`.
+6. **Brand and render.** Set `"brand_kit"` in tutorial.json (default `shvr`). `bash standard/fetch_assets.sh` once, look at
+   `--stills` first, then `python3 standard/render_tutorial.py tutorials/<topic> --format both [--brand <slug>]`.
 7. **Check.** Look at `frames/` (privacy), then `python3 standard/gates.py tutorials/<topic>`, then watch both MP4s with sound.
 8. **Review.** Jason watches it. Set `review.jason_watched: true` and commit. Only then does it go to the franchise owner.
 
@@ -42,4 +46,4 @@ session the proxy supplies it).
 ## Tutorials
 | Tutorial | For | Steps | Length | Review |
 |---|---|---|---|---|
-| [book-job-from-estimate](tutorials/book-job-from-estimate/) | Office staff (Stephanie) | 7 | 0:56 | Waiting for Jason |
+| [book-job-from-estimate](tutorials/book-job-from-estimate/) | Office staff (Stephanie) | 7 | 0:58 | SHVR + That 1 Painter kits; waiting for Jason |
