@@ -28,6 +28,16 @@ tutorials/<topic>/        one folder per tutorial
   output/                 <topic>_16x9.mp4 and <topic>_9x16.mp4 (+ <topic>_<brand>_<fmt>.mp4 for other kits)
 ```
 
+## Set up a new machine or another Claude (everything needed is in this repo)
+1. `git clone https://github.com/whoisjaso/shvr-video-edit.git` (private; until PR #1 merges, add `--branch claude/awesome-ritchie-3ksfpv`).
+2. Needs: Python 3 with Pillow and numpy, ffmpeg/ffprobe, Node with Playwright and Chromium (PDF guides and logo rasterising).
+3. `bash standard/fetch_assets.sh` (brand fonts and the music bed; not stored in git).
+4. An ElevenLabs key as `ELEVENLABS_API_KEY` for new narration and sounds (in a Claude Code cloud session with the ElevenLabs
+   connection the proxy supplies it). Paid plan (Starter or higher) before anything goes to franchise owners.
+5. Open the repo in Claude Code: the `shvr-tutorial` skill in `.claude/skills/` loads automatically, and CLAUDE.md sets the rules.
+6. Check it works: `python3 standard/render_tutorial.py tutorials/book-job-from-estimate --format 16x9 --stills` and
+   `python3 standard/render_pdf.py tutorials/book-job-from-estimate`.
+
 ## Make a new tutorial (from a screen recording, preferred, or screenshots)
 Recording: follow `.claude/skills/shvr-tutorial/references/recording.md` for capture and mark-up; the steps below are the same after that.
 
