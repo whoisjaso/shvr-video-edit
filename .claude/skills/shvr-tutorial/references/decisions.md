@@ -1,0 +1,17 @@
+# Decision log (why it looks and sounds the way it does)
+
+Append one line per change: date, who asked, what changed, where.
+
+| Date | From | Decision | Where |
+|---|---|---|---|
+| 2026-11-25 | Jason | Make it "extremely clean" for a staff member (Stephanie) who needs to book jobs: narrated, SFX, voiceover | first tutorial |
+| 2026-11-25 | Jason | Set the text in the renderer; crop the text baked into the screenshots | render_tutorial.py `body` |
+| 2026-11-25 | Jason (via repo request) | Blur all customer, staff and crew details and unneeded dollar amounts; screenshots only; nothing to a franchise owner until Jason has watched it | STANDARD.md §2, gates.py |
+| 2026-11-25 | Jason | Every heading in title case | renderer `heading()` |
+| 2026-11-25 | Jason | Turn the motion design into a skill | this skill |
+| 2026-12-02 | Jason | "I don't like the fonts": the brand's own type replaces Inter-only | brand kits |
+| 2026-12-02 | Jason | "It needs SFX just like any other thing": a sound on every beat | STANDARD.md §6, make_sfx.py |
+| 2026-12-02 | Jason | The skill lives in this repo, distinct and catered to SHVR (moved out of vsl-kit) | .claude/skills/shvr-tutorial |
+| 2026-12-02 | Jason | Use SHVR's real logo and theme; kits for every brand on SHVR (T1P, Action Exteriors, Monty's, Pink's, EleFence, Garage Up, ResiBrands) | brand/ |
+| 2026-12-02 | Jason | Most videos use the SHVR template; brand versions only where a brand needs changes; the whole process lives in the skill | references/brands.md |
+| 2026-12-02 | Claude | SHVR default kit is dark (matches shvr.app), teal last-word accent, recoloured highlight boxes | brand/shvr/theme.json |

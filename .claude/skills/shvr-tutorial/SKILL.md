@@ -9,6 +9,29 @@ Screenshots and a problem in, a narrated, branded walkthrough out (16:9 and 9:16
 `tutorials/<topic>/tutorial.json` plus a brand kit, so every tutorial looks and sounds like the brand and a new one is mostly writing.
 This skill is the SHVR repo's own: the rules are `standard/STANDARD.md`, the tools are in `standard/`, the kits are in `brand/`.
 
+## The playbook (read in this order; everything a model needs is in this folder)
+| File | Read it when | What it gives you |
+|---|---|---|
+| `references/ideation.md` | Before anything: a request arrives | Intake questions, is it worth a video, the backlog by role, how to capture screenshots, planning the beats |
+| `references/writing.md` | Writing tutorial.json | Every field's job with examples, the narration voice, banned words, timing the clicks |
+| `references/brands.md` | Choosing the kit, or a brand needs something different | SHVR template vs brand variant (what goes where), each kit's quirks, adding a brand |
+| `references/motion-spec.md` | Changing how anything looks or moves | Every size, colour role, timing and easing in numbers |
+| `references/qa-checklist.md` | Before Jason sees it, and at hand-off | Stills checklist, watch checklist, gates, hand-off steps |
+| `references/troubleshooting.md` | Something breaks or looks off | Known failures and fixes, logo rasterising snippet |
+| `references/decisions.md` | Before changing a rule; after Jason gives feedback | Why each rule exists; append a line for every new decision |
+| `assets/tutorial.template.json` | Starting a new tutorial | The empty shape with every field |
+| `standard/STANDARD.md` (repo) | Always | The rules as law; this skill is how to follow them |
+
+## How to think about every tutorial
+- **One person, one task, one sitting.** Picture the staff member with SHVR open in the next tab. Every second of the video either
+  shows them where to click next or it goes.
+- **SHVR template first.** Most videos are SHVR-branded and work for every brand. Make a brand version only when the brand looks,
+  words or steps actually differ (`brands.md`).
+- **Look before you render.** `--stills` takes seconds; a render takes minutes. Iterate on stills.
+- **Privacy is the first gate, not the last.** A blur missed once is a customer's name sent to a franchise.
+- **Jason's taste is the bar.** He scores the result; when he gives a score or a note, fix it and log it in `decisions.md` so the next
+  model starts where he left off.
+
 ## Owner rules (Jason)
 1. **Extremely clean, and on brand.** The brand's own colours, logo and type (2026-12-02: "find their logo, theme, etc, so that the
    videos use those colors"). SHVR's kit is the default; every ResiBrands brand has its own (`brand/<slug>/theme.json`).
@@ -23,17 +46,17 @@ This skill is the SHVR repo's own: the rules are `standard/STANDARD.md`, the too
 | # | Step | Command | Check |
 |---|---|---|---|
 | 0 | Assets once per machine | `bash standard/fetch_assets.sh` | brand fonts and the music bed in `standard/fonts`, `standard/music` |
-| 1 | Problem | `audience`, `problem` in tutorial.json (copy `tutorials/book-job-from-estimate/tutorial.json`) | one task; "done" is clear |
+| 1 | Problem | intake (`references/ideation.md`); `audience`, `problem` in tutorial.json (from `assets/tutorial.template.json`) | one task; "done" is clear |
 | 2 | Screens | GIF: `python3 standard/extract_frames.py walk.gif tutorials/<topic>`; or `source/step1.png`... | one screen per click, spot boxed in orange |
 | 3 | Privacy | `privacy` boxes per step + `privacy_notes` | open every image: names, contact details, money |
 | 4 | Layout | `python3 standard/detect.py tutorials/<topic>/source/step*.png` -> `body` + `targets` | boxes match the highlights |
-| 5 | Brand | `"brand_kit": "<slug>"` in tutorial.json (default `shvr`) | the franchise the viewer works for |
-| 6 | Words | each step `title`, `text`, `say`; `intro_say`, `outro` | no em dashes, no dollar figures, exact labels |
+| 5 | Brand | `"brand_kit"` in tutorial.json (default `shvr`); brand variant rules in `references/brands.md` | template or variant decided |
+| 6 | Words | each step `title`, `text`, `say`; `intro_say`, `outro` (`references/writing.md`) | no em dashes, no dollar figures, exact labels |
 | 7 | Voice | `python3 standard/make_voice.py tutorials/<topic>` | listen to a line or two |
 | 8 | Timing | each target's `at` = when the voice names that button | ffprobe the line if unsure |
 | 9 | Stills | `python3 standard/render_tutorial.py tutorials/<topic> --format both --stills` | every PNG in `stills/`: nothing cut off, privacy holds, logo reads |
 | 10 | Render | `python3 standard/render_tutorial.py tutorials/<topic> --format both [--brand <slug>]` | about 4 to 6 min per format on 4 CPUs |
-| 11 | Gates | `python3 standard/gates.py tutorials/<topic> [--brand <slug>]` | all PASS; prints the review state |
+| 11 | Gates + QA | `references/qa-checklist.md`, then `python3 standard/gates.py tutorials/<topic> [--brand <slug>]` | all PASS; prints the review state |
 | 12 | Review | send to Jason; after he watches, `review.jason_watched: true` | only then to the franchise |
 
 The same tutorial can go out in another brand's kit: `--brand t1p` writes `<topic>_t1p_16x9.mp4` beside the default one.

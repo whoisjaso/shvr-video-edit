@@ -46,4 +46,4 @@ session the proxy supplies it).
 ## Tutorials
 | Tutorial | For | Steps | Length | Review |
 |---|---|---|---|---|
-| [book-job-from-estimate](tutorials/book-job-from-estimate/) | Office staff (Stephanie) | 7 | 0:58 | SHVR + That 1 Painter kits; waiting for Jason |
+| [book-job-from-estimate](tutorials/book-job-from-estimate/) | Office staff (Stephanie) | 7 | 0:57 | SHVR + That 1 Painter kits; waiting for Jason |
