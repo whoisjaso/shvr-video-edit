@@ -14,6 +14,7 @@ a cursor that glides and clicks, step headings that rise in, a logo outro. Every
 """
 import json, math, os, subprocess, sys, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+import tutorial_lib
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 TUT = sys.argv[1].rstrip("/"); FMT = (sys.argv[sys.argv.index("--format") + 1] if "--format" in sys.argv else "both")
@@ -43,29 +44,25 @@ def fade(im, a):                                              # multiply an RGBA
     if a >= 1: return im
     im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * max(0, a)))); return im
 
-# ---------- privacy blur, then recolour the orange highlight boxes to the brand's mark colour ----------
-STEPS = CFG["steps"]; os.makedirs(os.path.join(TUT, "frames"), exist_ok=True)
-ORANGE = np.array([255, 106, 0], float); frames = []
-for k, s in enumerate(STEPS):
-    im = Image.open(os.path.join(TUT, s["frame"])).convert("RGB")
-    for p in CFG.get("privacy", []):
-        if p["step"] == k + 1:
-            x0, y0, x1, y1 = p["box"]; reg = im.crop((x0, y0, x1, y1))
-            reg = reg.resize((max(1, (x1 - x0) // 10), max(1, (y1 - y0) // 10)), Image.BILINEAR).resize((x1 - x0, y1 - y0), Image.BILINEAR).filter(ImageFilter.GaussianBlur(6))
-            im.paste(reg, (x0, y0))
-    im.save(os.path.join(TUT, "frames", f"step{k + 1}.png"))
-    if CFG.get("recolor_highlights", True) and MARK != (255, 106, 0):
-        a = np.asarray(im).astype(float); r, g, b = a[..., 0], a[..., 1], a[..., 2]; mx, mn = a.max(2), a.min(2)
-        hue_ok = (r >= g) & (g >= b) & (r - b > 40) & ((g - b) < 0.62 * (r - b)) & ((g - b) > 0.2 * (r - b))   # orange hues only
-        w = np.where(hue_ok, np.clip((mx - mn) / 255.0, 0, 1), 0)[..., None]                                    # anti-aliased edges blend
-        a = np.clip(a + w * (np.array(MARK, float) - ORANGE), 0, 255); im = Image.fromarray(a.astype(np.uint8))
-    frames.append(im)
+# ---------- privacy blur, then recolour the orange highlight boxes to the brand's mark colour (tutorial_lib, shared with the PDF) ----------
+STEPS = CFG["steps"]; RECMODE = CFG.get("source") == "recording"
+if RECMODE:                                                   # live screen recording: blur per frame, no highlight boxes to recolour
+    for s in STEPS: s.setdefault("body", CFG.get("body"))
+    REC = tutorial_lib.Recording(os.path.join(TUT, CFG["recording"]), CFG.get("privacy", [])); frames = None
+    DRAW_CURSOR = CFG.get("draw_cursor", False)               # the real cursor is in the footage
+else:
+    frames = tutorial_lib.prepare_frames(TUT, CFG, TH); DRAW_CURSOR = True
 
 # ---------- timeline (shared by both formats) ----------
 vo = [dur(os.path.join(TUT, "vo", f"line{k}.mp3")) for k in range(len(STEPS) + 1)]
 INTRO = max(vo[0] + 0.9, 3.0); spans = []; t = INTRO
 for k, s in enumerate(STEPS):
     last_at = max([g["at"] for g in s["targets"]] or [0]); d = max(vo[k + 1] + 1.1, last_at + 1.6); spans.append((t, d)); t += d
+TMAP = []
+if RECMODE:
+    for k, s in enumerate(STEPS):
+        f, warn = tutorial_lib.step_time_map(s, spans[k][1]); TMAP.append(f)
+        for w in warn: print(f"step {k + 1}: {w}")
 LAST = t; OUTRO = 3.6; LOGO_AT = 1.0; END = LAST + OUTRO; N = int(END * FPS)
 
 def wrap(d, text, f, width):
@@ -84,6 +81,7 @@ def background(W, H):
     return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert("RGBA")
 
 def render(fmt):
+    if RECMODE: REC.reset()
     V = fmt == "9x16"; W, H = (1080, 1920) if V else (1920, 1080); BG = background(W, H)
     M = 60 if V else 160
     fTitle, fSub = font("heading", 60 if V else 50), font("body", 34 if V else 28)
@@ -160,7 +158,7 @@ def render(fmt):
         y0 = min(max(cy - vh / 2, by0), by1 - vh) if vh <= bh else (by0 + by1) / 2 - vh / 2
         return x0, y0, vw, vh
     def body(k, x0, y0, vw, vh):
-        src = frames[k]; c = Image.new("RGB", (int(round(vw)) + 2, int(round(vh)) + 2), PAPER); bx0, by0, bx1, by1 = body_box(k)
+        src = REC.get(TMAP[k](BODY_T[0])) if RECMODE else frames[k]; c = Image.new("RGB", (int(round(vw)) + 2, int(round(vh)) + 2), PAPER); bx0, by0, bx1, by1 = body_box(k)
         sx0, sy0, sx1, sy1 = max(bx0, x0), max(by0, y0), min(bx1, x0 + vw), min(by1, y0 + vh)
         c.paste(src.crop((int(sx0), int(sy0), int(sx1), int(sy1))), (int(sx0 - x0), int(sy0 - y0)))
         return c.crop((0, 0, int(round(vw)), int(round(vh)))).resize((CW, CH), Image.BICUBIC)
@@ -181,7 +179,9 @@ def render(fmt):
             else: pos = p0
             break
         return pos
+    BODY_T = [0.0]
     def step_frame(k, ts):
+        BODY_T[0] = ts
         z, cx, cy = view(k, ts); x0, y0, vw, vh = window(k, z, cx, cy)
         img = chrome_c(k, ts).copy(); img.paste(body(k, x0, y0, vw, vh), (CARD[0], CARD[1]), mask); ImageDraw.Draw(img).rounded_rectangle(CARD, R, outline=LINE, width=2)
         px, py = cursor(k, ts); ox = CARD[0] + (px - x0) / vw * CW; oy = CARD[1] + (py - y0) / vh * CH; T = STEPS[k]["targets"]
@@ -190,7 +190,7 @@ def render(fmt):
             if 0 <= a < 0.6:
                 r = 10 + 44 * expo(a / 0.6); al = int(220 * (1 - a / 0.6)); ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
                 ImageDraw.Draw(ov).ellipse([ox - r, oy - r, ox + r, oy + r], outline=MARK + (al,), width=5); img = Image.alpha_composite(img, ov)
-        if CARD[0] - 20 < ox < CARD[2] and CARD[1] - 20 < oy < CARD[3]:
+        if DRAW_CURSOR and CARD[0] - 20 < ox < CARD[2] and CARD[1] - 20 < oy < CARD[3]:
             img.alpha_composite(A2 if any(0 <= ts - g["at"] < 0.16 for g in T) else A1, (int(ox), int(oy)))
         return img
 

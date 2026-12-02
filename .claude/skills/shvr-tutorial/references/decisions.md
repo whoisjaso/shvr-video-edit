@@ -15,3 +15,6 @@ Append one line per change: date, who asked, what changed, where.
 | 2026-12-02 | Jason | Use SHVR's real logo and theme; kits for every brand on SHVR (T1P, Action Exteriors, Monty's, Pink's, EleFence, Garage Up, ResiBrands) | brand/ |
 | 2026-12-02 | Jason | Most videos use the SHVR template; brand versions only where a brand needs changes; the whole process lives in the skill | references/brands.md |
 | 2026-12-02 | Claude | SHVR default kit is dark (matches shvr.app), teal last-word accent, recoloured highlight boxes | brand/shvr/theme.json |
+| 2026-12-02 | Jason | PDFs are part of the system: every tutorial ships a printable guide built from the same files | standard/render_pdf.py, references/pdf.md |
+| 2026-12-02 | Jason | Real tutorials are live screen recordings with a high-quality male voice; screenshots are the fallback | recording mode in render_tutorial.py, references/recording.md |
+| 2026-12-02 | Jason | Voice: Brian (ElevenLabs) chosen from Brian, Eric, Chris, Roger; replaces Sarah | standard/style.json |

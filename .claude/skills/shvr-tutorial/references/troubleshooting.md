@@ -4,6 +4,7 @@
 |---|---|---|
 | Font files are tiny and "JSON text data" | github.com/.../raw is blocked in Claude Code cloud sessions | Fetch from raw.githubusercontent.com (fetch_assets.sh already does) |
 | ElevenLabs music returns 402 | The Music API needs a paid plan | Use the Mixkit bed (fetch_assets.sh); sound generation and TTS work |
+| TTS 403 "output_format_not_allowed" / 402 "library voices" / 429 "concurrent" | Account on ElevenLabs Free (Dec 2026): 10,000 characters a month, 128 kbps max, premade voices only, 2 requests at a time | Use mp3_44100_128, run lines one after another, check `GET /v1/user/subscription` before a batch. Free-plan audio is not licensed for commercial use: Starter or higher before tutorials go to franchises |
 | A dark strip along the card's bottom | `body` box includes the GIF's dark backdrop | Trim `body` (run detect.py, check the still) |
 | Logo looks tiny | Square or tall logo at a fixed height | `logo_scale` in the kit's theme.json |
 | Logo invisible | Light logo on a light kit (or dark on dark) | Use the other logo version, or `logo_tint` |

@@ -1,6 +1,6 @@
 ---
 name: shvr-tutorial
-description: Use whenever someone needs a how-to video for SHVR (the ResiBrands CRM at shvr.app) or for any ResiBrands brand that runs on it (That 1 Painter, Pink's Window Services, Monty's Handyman, Action Exteriors, EleFence, Garage Up, ResiBrands): "show her how to book a job", "make a walkthrough for this franchise", "turn these screenshots into a video", a GIF of annotated steps. Produces a branded, narrated motion walkthrough at 60 fps in 16:9 and 9:16 from screenshots, in the brand's own colours, logo and type, with a sound on every beat, privacy blurring, gates and Jason's review before anything goes out.
+description: Use whenever someone needs a how-to video for SHVR (the ResiBrands CRM at shvr.app) or for any ResiBrands brand that runs on it (That 1 Painter, Pink's Window Services, Monty's Handyman, Action Exteriors, EleFence, Garage Up, ResiBrands): "show her how to book a job", "make a walkthrough for this franchise", "turn these screenshots into a video", a GIF of annotated steps. Produces a branded, narrated motion walkthrough at 60 fps in 16:9 and 9:16 from a live screen recording or screenshots, plus a printable PDF guide, in the brand's own colours, logo and type, with a sound on every beat, privacy blurring, gates and Jason's review before anything goes out.
 ---
 
 # SHVR tutorial videos
@@ -15,6 +15,8 @@ This skill is the SHVR repo's own: the rules are `standard/STANDARD.md`, the too
 | `references/ideation.md` | Before anything: a request arrives | Intake questions, is it worth a video, the backlog by role, how to capture screenshots, planning the beats |
 | `references/writing.md` | Writing tutorial.json | Every field's job with examples, the narration voice, banned words, timing the clicks |
 | `references/brands.md` | Choosing the kit, or a brand needs something different | SHVR template vs brand variant (what goes where), each kit's quirks, adding a brand |
+| `references/recording.md` | The source is a screen recording (preferred) | Capture spec to send the recorder, marking clips and clicks, the time map, human reads |
+| `references/pdf.md` | Every tutorial (the guide ships with the video) | What the PDF contains, options, QA |
 | `references/motion-spec.md` | Changing how anything looks or moves | Every size, colour role, timing and easing in numbers |
 | `references/qa-checklist.md` | Before Jason sees it, and at hand-off | Stills checklist, watch checklist, gates, hand-off steps |
 | `references/troubleshooting.md` | Something breaks or looks off | Known failures and fixes, logo rasterising snippet |
@@ -40,14 +42,15 @@ This skill is the SHVR repo's own: the rules are `standard/STANDARD.md`, the too
 4. **Privacy before anything leaves the machine.** Blur customer names, addresses, phones, emails, staff and crew names, and any dollar
    amount the task doesn't need. Screenshots only, never a live store's saved data, exports or logins.
 5. **Nothing goes to a franchise owner until Jason has watched it** (`review.jason_watched`).
-6. One task per video, the exact button names, a voice that sounds like a patient colleague ("Sarah").
+6. One task per video, the exact button names, a voice that sounds like a patient colleague: **Brian** (male, chosen 2026-12-02).
+7. **Live screen recording is the real standard** (2026-12-02); screenshots are the fallback. **Every tutorial also ships as a PDF guide.**
 
 ## Process (run from the repo root)
 | # | Step | Command | Check |
 |---|---|---|---|
 | 0 | Assets once per machine | `bash standard/fetch_assets.sh` | brand fonts and the music bed in `standard/fonts`, `standard/music` |
 | 1 | Problem | intake (`references/ideation.md`); `audience`, `problem` in tutorial.json (from `assets/tutorial.template.json`) | one task; "done" is clear |
-| 2 | Screens | GIF: `python3 standard/extract_frames.py walk.gif tutorials/<topic>`; or `source/step1.png`... | one screen per click, spot boxed in orange |
+| 2 | Screens | Recording (preferred): `references/recording.md`, `python3 standard/scan_recording.py <mp4>`. Screenshots: GIF: `python3 standard/extract_frames.py walk.gif tutorials/<topic>`; or `source/step1.png`... | one screen per click, spot boxed in orange |
 | 3 | Privacy | `privacy` boxes per step + `privacy_notes` | open every image: names, contact details, money |
 | 4 | Layout | `python3 standard/detect.py tutorials/<topic>/source/step*.png` -> `body` + `targets` | boxes match the highlights |
 | 5 | Brand | `"brand_kit"` in tutorial.json (default `shvr`); brand variant rules in `references/brands.md` | template or variant decided |
@@ -57,6 +60,7 @@ This skill is the SHVR repo's own: the rules are `standard/STANDARD.md`, the too
 | 9 | Stills | `python3 standard/render_tutorial.py tutorials/<topic> --format both --stills` | every PNG in `stills/`: nothing cut off, privacy holds, logo reads |
 | 10 | Render | `python3 standard/render_tutorial.py tutorials/<topic> --format both [--brand <slug>]` | about 4 to 6 min per format on 4 CPUs |
 | 11 | Gates + QA | `references/qa-checklist.md`, then `python3 standard/gates.py tutorials/<topic> [--brand <slug>]` | all PASS; prints the review state |
+| 11b | PDF | `python3 standard/render_pdf.py tutorials/<topic> [--brand <slug>]` | every page looked at |
 | 12 | Review | send to Jason; after he watches, `review.jason_watched: true` | only then to the franchise |
 
 The same tutorial can go out in another brand's kit: `--brand t1p` writes `<topic>_t1p_16x9.mp4` beside the default one.

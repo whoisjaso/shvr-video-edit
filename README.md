@@ -10,7 +10,10 @@ standard/                 the rules every tutorial follows, and the tools
   STANDARD.md             editing rules: privacy, look, motion, narration, sound, gates, hand-off
   style.json              default brand kit, voice settings, sound levels, loudness, formats
   render_tutorial.py      tutorial.json + screenshots + narration -> 16:9 and 9:16 MP4 (60 fps)
-  make_voice.py           narration lines -> vo/lineN.mp3 (ElevenLabs, voice "Sarah")
+  make_voice.py           narration lines -> vo/lineN.mp3 (ElevenLabs, voice "Brian")
+  render_pdf.py           tutorial.json -> the printable PDF guide (brand cover, white step pages)
+  scan_recording.py       contact sheets + screen-change times for marking up a screen recording
+  tutorial_lib.py         shared by video and PDF: brand loading, privacy blur, highlight recolour, recording reader
   detect.py               finds the screenshot area and the orange highlight boxes on each step image
   extract_frames.py       splits a walkthrough GIF into step images
   gates.py                checks a finished tutorial and prints its review state
@@ -25,7 +28,9 @@ tutorials/<topic>/        one folder per tutorial
   output/                 <topic>_16x9.mp4 and <topic>_9x16.mp4 (+ <topic>_<brand>_<fmt>.mp4 for other kits)
 ```
 
-## Make a new tutorial (from a problem description and screenshots)
+## Make a new tutorial (from a screen recording, preferred, or screenshots)
+Recording: follow `.claude/skills/shvr-tutorial/references/recording.md` for capture and mark-up; the steps below are the same after that.
+
 1. **Problem.** Write the task in the staff member's words: who it's for, what they're stuck on, what "done" looks like. One task per video.
 2. **Screenshots.** One screenshot per click, in order, with the spot to click boxed in orange (the format of the book-job walkthrough).
    If you have a GIF: `python3 standard/extract_frames.py walkthrough.gif tutorials/<topic>`. Otherwise save them as `tutorials/<topic>/source/step1.png`, `step2.png`...
@@ -37,8 +42,9 @@ tutorials/<topic>/        one folder per tutorial
    (`ffprobe` the line length if unsure).
 6. **Brand and render.** Set `"brand_kit"` in tutorial.json (default `shvr`). `bash standard/fetch_assets.sh` once, look at
    `--stills` first, then `python3 standard/render_tutorial.py tutorials/<topic> --format both [--brand <slug>]`.
-7. **Check.** Look at `frames/` (privacy), then `python3 standard/gates.py tutorials/<topic>`, then watch both MP4s with sound.
-8. **Review.** Jason watches it. Set `review.jason_watched: true` and commit. Only then does it go to the franchise owner.
+7. **PDF.** `python3 standard/render_pdf.py tutorials/<topic> [--brand <slug>]`.
+8. **Check.** Look at `frames/` (privacy), then `python3 standard/gates.py tutorials/<topic>`, then watch both MP4s with sound.
+9. **Review.** Jason watches it. Set `review.jason_watched: true` and commit. Only then does it go to the franchise owner.
 
 Needs Python 3 with Pillow and numpy, ffmpeg, and an ElevenLabs key for new narration (`ELEVENLABS_API_KEY`; in a Claude Code cloud
 session the proxy supplies it).

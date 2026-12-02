@@ -4,3 +4,5 @@ __pycache__/
 *.video.mp4
 tutorials/*/output/mix*.wav
 tutorials/*/stills/
+tutorials/*/pdf_build/
+standard/voice_auditions/*.mp3

@@ -15,7 +15,7 @@ the renderer sets the type and applies title case to headings.
 | `outro.title` | The done state, past tense | "The [thing] is [done]." | "The job is booked." |
 | `outro.line` | What is now true, in their world | One sentence | "It now shows on the schedule with your crew." |
 
-## Narration voice (Sarah, a patient colleague sitting next to them)
+## Narration voice (Brian, a patient colleague sitting next to them)
 - Second person, contractions, plain words. "You'll see", "it's", "they'll get".
 - One action per sentence. Say where before what: "In the menu on the left, click Sales."
 - Name every button exactly as labelled, with its capital letters: Book Job, Assign To, Notify customer.

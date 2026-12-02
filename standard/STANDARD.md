@@ -16,7 +16,7 @@ Before any render leaves this machine:
   person, roster lists). Blur dollar amounts that the task does not need (pipeline value, totals). `privacy` boxes in tutorial.json
   are blurred automatically by the renderer; check `frames/` after every render.
 - Write what was blurred and what was checked in `privacy_notes`. The gate fails without it.
-- Use screenshots only. Never use a live store's saved data, exports or logins to build a tutorial.
+- Use screenshots or screen recordings only, of a demo record where possible; blur whatever real data shows. Never use a live store's saved data, exports or logins to build a tutorial.
 - Nothing goes to a franchise owner until Jason has watched it. Set `review.jason_watched` to true only after he has.
 
 ## 3. Look (the brand's own: colours, logo, type)
@@ -45,7 +45,7 @@ Before any render leaves this machine:
 - 60 fps exactly. 16:9 is 1920x1080, 9:16 is 1080x1920.
 
 ## 5. Narration
-- Voice: ElevenLabs "Sarah" (mature, reassuring, American), settings in `style.json`. One voice across every SHVR tutorial.
+- Voice: ElevenLabs "Brian" (deep, resonant, comforting, American man; Jason picked him from four male auditions on 2026-12-02), settings in `style.json`. One voice across every SHVR tutorial. A human read is allowed (recording.md in the skill).
 - One line per step plus a one-line intro ("Here's how to... It takes N quick steps.") and a short close on the last step ("And that's it. You're done.").
 - Plain words, second person, contractions, one action per sentence. Name every button exactly as it is labelled. Say numbers the
   way a person would. No em dashes.
@@ -73,7 +73,16 @@ Before any render leaves this machine:
 Both formats exist at 60/1 and the right size; loudness in range; no em dashes or dollar figures in the text; narration files match
 the steps; privacy notes recorded. Then a person watches both outputs with sound before Jason sees them.
 
-## 8. Hand-off
-1. Render, gate, watch.
+## 8. Sources: live recording first, screenshots as the fallback
+Jason, 2026-12-02: a real tutorial is a live screen recording with a high-quality male voice. Record a demo record at 1920x1080, 60 fps,
+one take; mark clips and clicks (`scan_recording.py`); the renderer plays the footage in the brand frame and lands every real click on
+the narration. Screenshots stay for quick ones. Full process: `.claude/skills/shvr-tutorial/references/recording.md`.
+
+## 9. The PDF guide
+Every tutorial ships with a printable guide from the same tutorial.json, kit and blur: `python3 standard/render_pdf.py tutorials/<topic>
+[--brand <slug>]`. Brand cover, white step pages (printer-friendly), done block, page footers. Details: the skill's `references/pdf.md`.
+
+## 10. Hand-off
+1. Render, gate, watch. Build the PDF.
 2. Jason watches. Set `review.jason_watched: true` in tutorial.json and commit.
 3. Only then does it go to the franchise owner or staff member. Record that in `review.sent_to_franchise_owner`.
