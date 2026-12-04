@@ -1,0 +1,101 @@
+{
+ "name": "ResiBrands",
+ "site": "https://resibrands.com",
+ "mode": "light",
+ "logo": "logo.png",
+ "logo_tint": [
+  22,
+  24,
+  29
+ ],
+ "colors": {
+  "bg_top": [
+   246,
+   247,
+   248
+  ],
+  "bg_bottom": [
+   232,
+   234,
+   237
+  ],
+  "glow": [
+   252,
+   240,
+   206
+  ],
+  "ink": [
+   22,
+   24,
+   29
+  ],
+  "muted": [
+   100,
+   106,
+   115
+  ],
+  "accent": [
+   232,
+   181,
+   60
+  ],
+  "accent_ink": [
+   10,
+   10,
+   10
+  ],
+  "mark": [
+   213,
+   169,
+   20
+  ],
+  "line": [
+   222,
+   225,
+   229
+  ],
+  "paper": [
+   244,
+   245,
+   246
+  ],
+  "dot_done": [
+   150,
+   156,
+   165
+  ],
+  "dot_next": [
+   222,
+   225,
+   229
+  ],
+  "shadow": [
+   22,
+   24,
+   29
+  ]
+ },
+ "fonts": {
+  "hero": [
+   "SpaceGrotesk.ttf",
+   "Bold"
+  ],
+  "heading": [
+   "SpaceGrotesk.ttf",
+   "Bold"
+  ],
+  "body": [
+   "DMSans.ttf",
+   "Regular"
+  ],
+  "label": [
+   "DMSans.ttf",
+   "Medium"
+  ]
+ },
+ "accent_last_word": true,
+ "card_glow": false,
+ "radius": 2,
+ "show_shvr": true,
+ "source": "resibrands.com 2026-12-02: gold #E8B53C, ink #16181D, bg #F4F5F6; Space Grotesk + DM Sans (both OFL, the site's own fonts)"
+}

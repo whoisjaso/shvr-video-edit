@@ -1,0 +1,97 @@
+{
+ "name": "Monty's Handyman Services",
+ "site": "https://getmontys.com",
+ "mode": "dark",
+ "logo": "logo_600.png",
+ "colors": {
+  "bg_top": [
+   34,
+   29,
+   22
+  ],
+  "bg_bottom": [
+   23,
+   20,
+   17
+  ],
+  "glow": [
+   70,
+   56,
+   22
+  ],
+  "ink": [
+   255,
+   248,
+   225
+  ],
+  "muted": [
+   184,
+   172,
+   150
+  ],
+  "accent": [
+   215,
+   166,
+   20
+  ],
+  "accent_ink": [
+   23,
+   20,
+   17
+  ],
+  "mark": [
+   215,
+   166,
+   20
+  ],
+  "line": [
+   56,
+   48,
+   38
+  ],
+  "paper": [
+   28,
+   24,
+   20
+  ],
+  "dot_done": [
+   130,
+   120,
+   100
+  ],
+  "dot_next": [
+   60,
+   52,
+   42
+  ],
+  "shadow": [
+   0,
+   0,
+   0
+  ]
+ },
+ "fonts": {
+  "hero": [
+   "FrancoisOne.ttf",
+   null
+  ],
+  "heading": [
+   "FrancoisOne.ttf",
+   null
+  ],
+  "body": [
+   "Overpass.ttf",
+   "Regular"
+  ],
+  "label": [
+   "Overpass.ttf",
+   "SemiBold"
+  ]
+ },
+ "accent_last_word": true,
+ "card_glow": true,
+ "radius": 6,
+ "show_shvr": true,
+ "source": "getmontys.com 2026-12-02: gold #D7A614, ink #171411, cream #FFF8E1; Francois One + Overpass (both OFL, the site's own fonts)",
+ "logo_scale": 1.15
+}

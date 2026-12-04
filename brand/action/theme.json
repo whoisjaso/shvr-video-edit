@@ -1,0 +1,96 @@
+{
+ "name": "Action Exteriors",
+ "site": "https://actionexteriors.com",
+ "mode": "light",
+ "logo": "logo_600.png",
+ "colors": {
+  "bg_top": [
+   246,
+   243,
+   236
+  ],
+  "bg_bottom": [
+   236,
+   229,
+   214
+  ],
+  "glow": [
+   250,
+   236,
+   214
+  ],
+  "ink": [
+   63,
+   8,
+   8
+  ],
+  "muted": [
+   122,
+   84,
+   74
+  ],
+  "accent": [
+   190,
+   72,
+   71
+  ],
+  "accent_ink": [
+   255,
+   255,
+   255
+  ],
+  "mark": [
+   190,
+   72,
+   71
+  ],
+  "line": [
+   222,
+   210,
+   186
+  ],
+  "paper": [
+   250,
+   249,
+   245
+  ],
+  "dot_done": [
+   170,
+   130,
+   120
+  ],
+  "dot_next": [
+   222,
+   210,
+   186
+  ],
+  "shadow": [
+   63,
+   8,
+   8
+  ]
+ },
+ "fonts": {
+  "hero": [
+   "Jost.ttf",
+   "ExtraBold"
+  ],
+  "heading": [
+   "Jost.ttf",
+   "Bold"
+  ],
+  "body": [
+   "Jost.ttf",
+   "Regular"
+  ],
+  "label": [
+   "Jost.ttf",
+   "Medium"
+  ]
+ },
+ "accent_last_word": true,
+ "card_glow": false,
+ "radius": 8,
+ "show_shvr": true,
+ "source": "actionexteriors.com 2026-12-02: red #BE4847, gold #F3B644, cream #F3EFE7, ink #3F0808; Futura Now (commercial) -> Jost (OFL, the site's body font)"
+}
