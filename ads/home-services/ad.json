@@ -1,0 +1,20 @@
+{
+ "slug": "home-services-onboard",
+ "title": "SHVR ad: home services onboarding",
+ "brand_kit": "shvr",
+ "audience": "Owners of home service businesses (painting, windows, handyman, exteriors, fencing, garages) who answer their own phone",
+ "say_name_as": "Shiver",
+ "lines": [
+  {"scene": "ring",    "say": "It's seven forty at night. Your phone rings. You're at dinner with your kids, so you let it go.", "head": "Your phone rings at dinner.", "kicker": "7:40 PM"},
+  {"scene": "missed",  "say": "That was a homeowner ready to book. By morning, they've hired the guy who picked up.", "head": "That call was a job.", "sub": "By morning, they hired someone else."},
+  {"scene": "pile",    "say": "You didn't start this business to chase voicemails, quotes and checks. But that's where your nights go.", "head": "This is where your nights go.", "sub": "You didn't start a business for this."},
+  {"scene": "shot", "shot": "calls",    "say": "Now picture this. The phone gets answered while you eat.", "head": "The phone gets answered.", "kicker": "Now picture this", "chip": "Call answered"},
+  {"scene": "shot", "shot": "quotes",   "say": "The quote goes out, and the customer approves it online.", "head": "The quote gets approved online.", "kicker": "Now picture this", "chip": "Quote approved"},
+  {"scene": "shot", "shot": "calendar", "say": "The crew sees the job on their phones.", "head": "The crew sees the job.", "kicker": "Now picture this", "chip": "Crew notified"},
+  {"scene": "shot", "shot": "job",      "say": "The deposit is in before anyone loads the truck.", "head": "The deposit is in.", "kicker": "Now picture this", "chip": "Deposit collected"},
+  {"scene": "morning", "say": "You wake up to booked work, not missed calls. That's Shiver. It answers the phone, sends the quote, books the crew and takes the payment.", "head": "Wake up to booked work.", "head2": "From first call to final payment."},
+  {"scene": "cta",     "say": "Bring the worst part of your week. We'll show you what Shiver does with it. Book a demo.", "head": "Bring the worst part of your week.", "button": "Book a demo", "url": "shvr.app"}
+ ],
+ "review": {"jason_watched": false},
+ "notes": "Screens are SHVR's own public product screenshots from shvr.app (demo data); names, contact details and dollar amounts blurred. No dollar figures, no income claims."
+}
