@@ -4,7 +4,9 @@ Customer tutorial videos for SHVR and the ResiBrands brands that run on it: shor
 Private. Every tutorial follows [standard/STANDARD.md](standard/STANDARD.md); the Claude Code skill is [.claude/skills/shvr-tutorial](.claude/skills/shvr-tutorial/SKILL.md).
 
 ```
-.claude/skills/shvr-tutorial/  the skill: process, motion spec, sound map (loads automatically in this repo)
+.claude/skills/shvr-tutorial/  the tutorial skill: process, motion spec, sound map (loads automatically in this repo)
+.claude/skills/shvr-ad/        the ad skill: angle, script, scenes, QA
+ads/                      ad renderer, voice and gates tools, one folder per ad (ads/README.md)
 brand/<slug>/             brand kits: logo, theme.json (colours, fonts, mode); see brand/README.md
 standard/                 the rules every tutorial follows, and the tools
   STANDARD.md             editing rules: privacy, look, motion, narration, sound, gates, hand-off
@@ -63,3 +65,9 @@ session the proxy supplies it).
 | Tutorial | For | Steps | Length | Review |
 |---|---|---|---|---|
 | [book-job-from-estimate](tutorials/book-job-from-estimate/) | Office staff (Stephanie) | 7 | 0:57 | SHVR + That 1 Painter kits; waiting for Jason |
+
+## Make an ad
+Read `.claude/skills/shvr-ad/SKILL.md`. In short: copy `ads/home-services/` to `ads/<name>/`, rewrite `ad.json`, then
+`python3 ads/make_voice.py ads/<name>`, `python3 ads/render_ad.py ads/<name> --format both --stills`, the same without `--stills`,
+and `python3 ads/gates.py ads/<name>`. Ads are listed in `ads/README.md`.
+

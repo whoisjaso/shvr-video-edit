@@ -6,7 +6,7 @@ usage: python3 ads/render_ad.py ads/<name> [--format 16x9|9x16|both] [--stills]
 Reads ads/<name>/ad.json (one entry per voice line: scene, say, head, sub, kicker, chip, shot), ads/<name>/vo/lineK.mp3 and
 ads/<name>/source/<shot>.png. Scenes: ring, missed, pile (a phone at night), shot (a product screen on a card with a chip),
 morning (the phone, booked work), cta (logo and button). Brand kit, fonts, sounds and loudness come from brand/ and standard/.
-Privacy: every shot is blurred (SHOTS[...]["blur"]) before it is cropped; check ads/<name>/frames/.
+Privacy: every shot is blurred (ad.json "shots"[...]["blur"]) before it is cropped; check ads/<name>/frames/.
 Writes ads/<name>/output/<slug>_<fmt>.mp4, or stills/ with --stills.
 """
 import json, math, os, subprocess, sys, numpy as np
@@ -21,15 +21,11 @@ C = {k: tuple(v) for k, v in TH["colors"].items()}; INK, MUTED, ACCENT, AINK = C
 RED, AMBER = (236, 84, 76), (240, 170, 60)
 LINES = CFG["lines"]; N = len(LINES)
 
-# privacy blur boxes and crops, in source pixels (wide crop for 16:9, tall crop for 9:16)
-SHOTS = {
- "calls":    dict(blur=[(960, 276, 1150, 352)], soft=None, crop={"16x9": (440, 30, 1160, 600), "9x16": (440, 30, 1160, 760)}),
- "quotes":   dict(blur=[(110, 715, 330, 780), (585, 715, 810, 780), (1060, 740, 1300, 805)], soft=None,
-                  crop={"16x9": (90, 585, 1040, 950), "9x16": (90, 585, 1040, 950)}),
- "calendar": dict(blur=[], soft=(170, 150, 1600, 1000), crop={"16x9": (0, 60, 1600, 1000), "9x16": (0, 60, 960, 1000)}),
- "job":      dict(blur=[(120, 240, 1160, 310), (1230, 215, 1570, 330), (1290, 575, 1560, 615)], soft=None,
-                  crop={"16x9": (120, 155, 1010, 640), "9x16": (120, 155, 1010, 640)}),
-}
+# privacy blur boxes and crops come from ad.json "shots": {name: {"blur": [[x0,y0,x1,y1]...], "soft": [x0,y0,x1,y1] or null,
+# "crop": {"16x9": [...], "9x16": [...]}}}, all in source pixels. "blur" pixelates (names, contact details, dollar amounts); "soft" blurs a busy region.
+SHOTS = {k: dict(blur=[tuple(b) for b in v.get("blur", [])], soft=tuple(v["soft"]) if v.get("soft") else None, crop={f: tuple(c) for f, c in v["crop"].items()})
+         for k, v in CFG.get("shots", {}).items()}
+PH = CFG.get("phone", {}); COL = {"red": RED, "amber": AMBER}
 
 def font(role, size):
     f, w = TH["fonts"][role]; ft = ImageFont.truetype(os.path.join(STD, "fonts", f), size)
@@ -81,14 +77,13 @@ LEAD, GAP, TAIL = 0.5, 0.32, 1.7
 VS = []; t = LEAD
 for k in range(N): VS.append(t); t += VO[k] + GAP                # voice starts
 SC = [0.0] + [VS[k] - 0.18 for k in range(1, N)]; END = VS[-1] + VO[-1] + TAIL; SC.append(END)   # scene k = [SC[k], SC[k+1])
-FIRST_SHOT = next(k for k, l in enumerate(LINES) if l["scene"] == "shot")
-MORNING = next(k for k, l in enumerate(LINES) if l["scene"] == "morning"); CTA = next(k for k, l in enumerate(LINES) if l["scene"] == "cta")
-PILE = next(k for k, l in enumerate(LINES) if l["scene"] == "pile")
+FIRST_SHOT = next((k for k, l in enumerate(LINES) if l["scene"] in ("shot", "morning", "cta")), N - 1)   # where night turns to day
+def first(sc): return next((k for k, l in enumerate(LINES) if l["scene"] == sc), N - 1)
+MORNING, CTA, PILE = first("morning"), first("cta"), first("pile")
 RINGS = [0.25, 2.05, 3.85]                                        # phone buzz bursts in the ring scene (s), each 1.0 s
-PILE_N = [("12 Voicemails", "Phone", RED), ("Quote Still Not Sent", "3 days ago", AMBER), ("Invoice Unpaid", "34 days", RED),
-          ("Crew: Where Are We Tomorrow?", "Messages", AMBER), ("Missed Call", "Local number", RED)]
-MORN_N = [("Call Answered, Job Booked", "SHVR, overnight"), ("Quote Approved Online", "SHVR, overnight"),
-          ("Deposit Received", "SHVR, this morning"), ("Crew Confirmed For Today", "SHVR, this morning")]
+PILE_N = [(n[0], n[1], COL[n[2]]) for n in PH.get("pile", [])]; MORN_N = [tuple(n) for n in PH.get("morning", [])]
+CLK = {k: PH.get("clock_" + k, v) for k, v in dict(ring=["7:40", "Thursday evening"], missed=["7:41", "Thursday evening"], next=["6:58", "Friday morning"],
+                                                    pile=["10:52", "Still working"], morning=["6:30", "Friday morning"]).items()}
 PILE_AT = [0.25 + 0.75 * i for i in range(len(PILE_N))]; MORN_AT = [0.35 + 0.55 * i for i in range(len(MORN_N))]
 HEAD2_AT = VO[MORNING] * 0.36; BTN_AT = VO[CTA] * 0.74 + 0.18; CHIP_F = 0.5
 
@@ -179,7 +174,7 @@ def render(fmt):
         put(cv, ISLAND, x + (PW - ISLAND.width) / 2, y + IN + 14, a); sx, sy = x + IN, y + IN; cin = a * (expo(tt / 0.35) if not first else 1)
         ny = sy + PW * 0.52
         if sc == "ring":
-            clock(cv, sx, sy + PW * 0.17, "7:40", "Thursday evening", a)
+            clock(cv, sx, sy + PW * 0.17, *CLK["ring"], a)
             put(cv, AV, sx + (SW - AV.width) / 2, sy + PW * 0.62, a)
             hd = Image.new("RGBA", (SW, round(PW * 0.2)), (0, 0, 0, 0)); d = ImageDraw.Draw(hd)
             d.text(((SW - f_call.getlength("Incoming Call")) / 2, 0), "Incoming Call", font=f_call, fill=INK); d.text(((SW - f_ns.getlength("Local number")) / 2, PW * 0.11), "Local number", font=f_ns, fill=MUTED)
@@ -187,16 +182,16 @@ def render(fmt):
             put(cv, BTN_R, sx + SW * 0.25 - BTN_R.width / 2, by, a); put(cv, BTN_G, sx + SW * 0.75 - BTN_G.width / 2, by, a, 1 + 0.06 * math.sin(ts * 9))
         elif sc == "missed":
             flip = VO[k] * 0.52; m = inout((tt - flip) / 0.5)
-            if m < 1: clock(cv, sx, sy + PW * 0.17, "7:41", "Thursday evening", cin * (1 - m))
-            if m > 0: clock(cv, sx, sy + PW * 0.17, "6:58", "Friday morning", a * m)
+            if m < 1: clock(cv, sx, sy + PW * 0.17, *CLK["missed"], cin * (1 - m))
+            if m > 0: clock(cv, sx, sy + PW * 0.17, *CLK["next"], a * m)
             p = expo((tt - 0.15) / 0.5); put(cv, MISSED, sx + 14, ny - 24 * (1 - p), a * p)
         elif sc == "pile":
-            clock(cv, sx, sy + PW * 0.17, "10:52", "Still working", cin)
+            clock(cv, sx, sy + PW * 0.17, *CLK["pile"], cin)
             for i, sp in enumerate(PILE_S):
                 p = expo((tt - PILE_AT[i]) / 0.5)
                 if tt >= PILE_AT[i]: put(cv, sp, sx + 14, ny + i * (NH + 12) - 24 * (1 - p), a * p)
         elif sc == "morning":
-            clock(cv, sx, sy + PW * 0.17, "6:30", "Friday morning", a)
+            clock(cv, sx, sy + PW * 0.17, *CLK["morning"], a)
             for i, sp in enumerate(MORN_S):
                 p = expo((tt - MORN_AT[i]) / 0.5)
                 if tt >= MORN_AT[i]: put(cv, sp, sx + 14, ny + i * (NH + 12) - 24 * (1 - p), a * p)

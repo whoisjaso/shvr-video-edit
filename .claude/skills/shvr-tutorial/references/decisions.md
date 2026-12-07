@@ -18,3 +18,5 @@ Append one line per change: date, who asked, what changed, where.
 | 2026-12-02 | Jason | PDFs are part of the system: every tutorial ships a printable guide built from the same files | standard/render_pdf.py, references/pdf.md |
 | 2026-12-02 | Jason | Real tutorials are live screen recordings with a high-quality male voice; screenshots are the fallback | recording mode in render_tutorial.py, references/recording.md |
 | 2026-12-02 | Jason | Voice: Brian (ElevenLabs) chosen from Brian, Eric, Chris, Roger; replaces Sarah | standard/style.json |
+| 2026-12-04 | Jason | An ad for home service owners to onboard onto SHVR: "emotionalize them, future pace them"; both formats | ads/home-services, ads/render_ad.py |
+| 2026-12-07 | Jason | Ads live in this repo at the same standard as walkthroughs, usable by any model | .claude/skills/shvr-ad, ads/make_voice.py, ads/gates.py |

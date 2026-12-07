@@ -1,0 +1,32 @@
+{
+ "slug": "home-services-onboard",
+ "title": "SHVR ad: home services onboarding",
+ "brand_kit": "shvr",
+ "audience": "Owners of home service businesses (painting, windows, handyman, exteriors, fencing, garages) who answer their own phone",
+ "say_name_as": "Shiver",
+ "lines": [
+  {"scene": "ring",    "say": "It's seven forty at night. Your phone rings. You're at dinner with your kids, so you let it go.", "head": "Your phone rings at dinner.", "kicker": "7:40 PM"},
+  {"scene": "missed",  "say": "That was a homeowner ready to book. By morning, they've hired the guy who picked up.", "head": "That call was a job.", "sub": "By morning, they hired someone else."},
+  {"scene": "pile",    "say": "You didn't start this business to chase voicemails, quotes and checks. But that's where your nights go.", "head": "This is where your nights go.", "sub": "You didn't start a business for this."},
+  {"scene": "shot", "shot": "calls",    "say": "Now picture this. The phone gets answered while you eat.", "head": "The phone gets answered.", "kicker": "Now picture this", "chip": "Call answered"},
+  {"scene": "shot", "shot": "quotes",   "say": "The quote goes out, and the customer approves it online.", "head": "The quote gets approved online.", "kicker": "Now picture this", "chip": "Quote approved"},
+  {"scene": "shot", "shot": "calendar", "say": "The crew sees the job on their phones.", "head": "The crew sees the job.", "kicker": "Now picture this", "chip": "Crew notified"},
+  {"scene": "shot", "shot": "job",      "say": "The deposit is in before anyone loads the truck.", "head": "The deposit is in.", "kicker": "Now picture this", "chip": "Deposit collected"},
+  {"scene": "morning", "say": "You wake up to booked work, not missed calls. That's Shiver. It answers the phone, sends the quote, books the crew and takes the payment.", "head": "Wake up to booked work.", "head2": "From first call to final payment."},
+  {"scene": "cta",     "say": "Bring the worst part of your week. We'll show you what Shiver does with it. Book a demo.", "head": "Bring the worst part of your week.", "button": "Book a demo", "url": "shvr.app"}
+ ],
+ "shots": {
+  "calls":    {"blur": [[960, 276, 1150, 352]], "soft": null, "crop": {"16x9": [440, 30, 1160, 600], "9x16": [440, 30, 1160, 760]}},
+  "quotes":   {"blur": [[110, 715, 330, 780], [585, 715, 810, 780], [1060, 740, 1300, 805]], "soft": null, "crop": {"16x9": [90, 585, 1040, 950], "9x16": [90, 585, 1040, 950]}},
+  "calendar": {"blur": [], "soft": [170, 150, 1600, 1000], "crop": {"16x9": [0, 60, 1600, 1000], "9x16": [0, 60, 960, 1000]}},
+  "job":      {"blur": [[120, 240, 1160, 310], [1230, 215, 1570, 330], [1290, 575, 1560, 615]], "soft": null, "crop": {"16x9": [120, 155, 1010, 640], "9x16": [120, 155, 1010, 640]}}
+ },
+ "phone": {
+  "pile": [["12 Voicemails", "Phone", "red"], ["Quote Still Not Sent", "3 days ago", "amber"], ["Invoice Unpaid", "34 days", "red"], ["Crew: Where Are We Tomorrow?", "Messages", "amber"], ["Missed Call", "Local number", "red"]],
+  "morning": [["Call Answered, Job Booked", "SHVR, overnight"], ["Quote Approved Online", "SHVR, overnight"], ["Deposit Received", "SHVR, this morning"], ["Crew Confirmed For Today", "SHVR, this morning"]]
+ },
+ "music": "discover.mp3",
+ "privacy_notes": "calls: caller name and phone. quotes: the customer name is cropped out, three prices blurred. calendar: every event softened so no name reads. job: customer, contact and crew rows, the total and the paid/due line.",
+ "review": {"jason_watched": false},
+ "notes": "Screens are SHVR's own public product screenshots from shvr.app (demo data); names, contact details and dollar amounts blurred. No dollar figures, no income claims."
+}
