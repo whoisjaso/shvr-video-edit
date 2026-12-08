@@ -1,0 +1,97 @@
+{
+ "name": "Garage Up",
+ "site": "https://garageup.com",
+ "mode": "light",
+ "logo": "logo_icon.png",
+ "colors": {
+  "bg_top": [
+   255,
+   255,
+   255
+  ],
+  "bg_bottom": [
+   234,
+   242,
+   241
+  ],
+  "glow": [
+   236,
+   252,
+   196
+  ],
+  "ink": [
+   0,
+   64,
+   66
+  ],
+  "muted": [
+   84,
+   116,
+   116
+  ],
+  "accent": [
+   0,
+   73,
+   75
+  ],
+  "accent_ink": [
+   219,
+   252,
+   84
+  ],
+  "mark": [
+   0,
+   73,
+   75
+  ],
+  "line": [
+   214,
+   228,
+   226
+  ],
+  "paper": [
+   244,
+   248,
+   247
+  ],
+  "dot_done": [
+   105,
+   162,
+   151
+  ],
+  "dot_next": [
+   214,
+   228,
+   226
+  ],
+  "shadow": [
+   0,
+   64,
+   66
+  ]
+ },
+ "fonts": {
+  "hero": [
+   "Jost.ttf",
+   "Bold"
+  ],
+  "heading": [
+   "Jost.ttf",
+   "SemiBold"
+  ],
+  "body": [
+   "Jost.ttf",
+   "Regular"
+  ],
+  "label": [
+   "Jost.ttf",
+   "Medium"
+  ]
+ },
+ "accent_last_word": false,
+ "card_glow": false,
+ "radius": 8,
+ "show_shvr": true,
+ "source": "garageup.com 2026-12-02: teal #00494B, lime #DBFC54, link #69A297; Futura Now (commercial) -> Jost (OFL)",
+ "logo_scale": 1.5
+}

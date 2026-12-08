@@ -1,0 +1,27 @@
+{
+ "key": "2600dd08f25b385a592be99a2cc73d3dbacd7b84",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 16.329,
+ "sents": [
+  [
+   0.0,
+   3.268,
+   "Before you touch SHVR, take a baseline from HouseCall Pro."
+  ],
+  [
+   3.468,
+   6.46,
+   "Switch to the company by its full name, and check the header."
+  ],
+  [
+   6.66,
+   10.757,
+   "Then write down the totals: customers, jobs, estimates and invoices."
+  ],
+  [
+   10.957,
+   16.329,
+   "Group invoices by status, note the open balance, and list any bank payments still pending."
+  ]
+ ]
+}

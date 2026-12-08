@@ -1,0 +1,97 @@
+{
+ "name": "EleFence",
+ "site": "https://elefence.com",
+ "mode": "light",
+ "logo": "logo_600.png",
+ "colors": {
+  "bg_top": [
+   248,
+   245,
+   234
+  ],
+  "bg_bottom": [
+   238,
+   230,
+   210
+  ],
+  "glow": [
+   252,
+   226,
+   196
+  ],
+  "ink": [
+   26,
+   19,
+   14
+  ],
+  "muted": [
+   110,
+   95,
+   80
+  ],
+  "accent": [
+   238,
+   130,
+   23
+  ],
+  "accent_ink": [
+   255,
+   255,
+   255
+  ],
+  "mark": [
+   238,
+   130,
+   23
+  ],
+  "line": [
+   226,
+   214,
+   190
+  ],
+  "paper": [
+   246,
+   242,
+   228
+  ],
+  "dot_done": [
+   160,
+   140,
+   120
+  ],
+  "dot_next": [
+   226,
+   214,
+   190
+  ],
+  "shadow": [
+   26,
+   19,
+   14
+  ]
+ },
+ "fonts": {
+  "hero": [
+   "Bungee.ttf",
+   null
+  ],
+  "heading": [
+   "NunitoSans.ttf",
+   "ExtraBold"
+  ],
+  "body": [
+   "NunitoSans.ttf",
+   "Regular"
+  ],
+  "label": [
+   "NunitoSans.ttf",
+   "SemiBold"
+  ]
+ },
+ "accent_last_word": false,
+ "card_glow": false,
+ "radius": 4,
+ "show_shvr": true,
+ "source": "elefence.com 2026-12-02: orange #EE8217, cream #F6F2E4, ink #1A130E; Bungee + Nunito Sans (both OFL, the site's own fonts)",
+ "logo_scale": 1.9
+}

@@ -1,0 +1,37 @@
+{
+ "key": "a7a2a5480150d0d8e17edf16d1f3ea361598c96b",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 15.747,
+ "sents": [
+  [
+   0.0,
+   2.229,
+   "The stop lines repeat the same causes."
+  ],
+  [
+   2.379,
+   4.821,
+   "Duplicate customers that SHVR keeps as one."
+  ],
+  [
+   5.021,
+   9.56,
+   "Cancelled jobs, and unpaid cancelled invoices, that stay in HouseCall Pro."
+  ],
+  [
+   9.76,
+   11.197,
+   "Our own status choices."
+  ],
+  [
+   11.347,
+   13.049,
+   "A bank payment that's still pending."
+  ],
+  [
+   13.199,
+   15.747,
+   "And the boards counting differently from the API."
+  ]
+ ]
+}

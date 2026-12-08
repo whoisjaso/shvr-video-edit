@@ -1,0 +1,37 @@
+{
+ "key": "d95277b445d278cc22b10dc501a1dee089621014",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 16.455,
+ "sents": [
+  [
+   0.0,
+   1.531,
+   "Now open the store in SHVR."
+  ],
+  [
+   1.681,
+   5.743,
+   "Click the switcher, search the location name, and pick the right brand and store."
+  ],
+  [
+   5.943,
+   8.815,
+   "Go to Settings, Integrations, Apps and other software."
+  ],
+  [
+   9.015,
+   11.26,
+   "Reload once, and check the switcher again."
+  ],
+  [
+   11.46,
+   13.208,
+   "You should see No import runs yet."
+  ],
+  [
+   13.408,
+   16.455,
+   "If a run already exists, stop and ask your manager."
+  ]
+ ]
+}

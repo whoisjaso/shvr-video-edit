@@ -1,0 +1,32 @@
+{
+ "key": "99a48605f494621c217e739bf93e12e3a63df32b",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 20.598,
+ "sents": [
+  [
+   0.0,
+   3.813,
+   "Override only when every stop line is identified and proven."
+  ],
+  [
+   4.013,
+   11.231,
+   "Write the reason in plain, full sentences, one short paragraph per cause: the line, the count, why it's off, and whose rule it is."
+  ],
+  [
+   11.431,
+   14.28,
+   "A saved reason can't be edited, so check it first."
+  ],
+  [
+   14.48,
+   16.781,
+   "Then your manager clicks Override and review."
+  ],
+  [
+   16.981,
+   20.598,
+   "Rate lines and tiny gaps go in your notes, flagged for the owner."
+  ]
+ ]
+}

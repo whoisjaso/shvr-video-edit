@@ -1,0 +1,22 @@
+{
+ "key": "bad29e4fbd50e8c0c798b28a4ef59c945c4996fd",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 8.184,
+ "sents": [
+  [
+   0.0,
+   4.267,
+   "The preview has to tie: HouseCall Pro and SHVR totals off by zero."
+  ],
+  [
+   4.467,
+   6.101,
+   "If not, find out why first."
+  ],
+  [
+   6.251,
+   8.184,
+   "Then click Bring in changes, once."
+  ]
+ ]
+}

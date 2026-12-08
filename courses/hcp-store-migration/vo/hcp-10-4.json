@@ -1,0 +1,37 @@
+{
+ "key": "8bbaa2b587eaff89b0ad1f2221930fb30b9e6233",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 16.657,
+ "sents": [
+  [
+   0.0,
+   1.578,
+   "On that day you have a window."
+  ],
+  [
+   1.728,
+   4.086,
+   "Noon to six in the evening, Central time."
+  ],
+  [
+   4.286,
+   6.522,
+   "The delta is finished and proven by six."
+  ],
+  [
+   6.672,
+   9.984,
+   "So prepare the day before, start at noon, and watch the clock."
+  ],
+  [
+   10.184,
+   14.428,
+   "If it's four thirty and the import isn't finished, tell your manager right away."
+  ],
+  [
+   14.628,
+   16.657,
+   "Never skip a check to make the deadline."
+  ]
+ ]
+}

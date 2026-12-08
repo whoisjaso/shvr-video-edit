@@ -1,0 +1,27 @@
+{
+ "key": "15b8aed34750b5fe810252e6b4a95c2b37bbae76",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 11.576,
+ "sents": [
+  [
+   0.0,
+   1.167,
+   "This is the tracker."
+  ],
+  [
+   1.317,
+   2.454,
+   "One row per store."
+  ],
+  [
+   2.604,
+   7.276,
+   "Find yours by brand, location number and name, and make sure all three match."
+  ],
+  [
+   7.476,
+   11.576,
+   "Find columns by their header name, not their letter, because columns move."
+  ]
+ ]
+}

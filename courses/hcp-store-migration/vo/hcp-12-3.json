@@ -1,0 +1,22 @@
+{
+ "key": "14063c86a73b4463f9f47ccd112767683f616dd6",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 7.786,
+ "sents": [
+  [
+   0.0,
+   1.611,
+   "The second difference is Preview."
+  ],
+  [
+   1.761,
+   5.069,
+   "You should see mostly, already in SHVR, and a few new records."
+  ],
+  [
+   5.269,
+   7.786,
+   "If it looks like a full re-import, stop, and ask."
+  ]
+ ]
+}

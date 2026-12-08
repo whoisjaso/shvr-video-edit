@@ -1,0 +1,22 @@
+{
+ "key": "0b6dbb45841787a72d66f5a4b211245115d2cfe6",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 8.415,
+ "sents": [
+  [
+   0.0,
+   2.554,
+   "If an older record doesn't match, leave it alone."
+  ],
+  [
+   2.754,
+   4.493,
+   "Flag it to the owner by its number."
+  ],
+  [
+   4.643,
+   8.415,
+   "Only your manager can approve a hand fix, one record at a time."
+  ]
+ ]
+}

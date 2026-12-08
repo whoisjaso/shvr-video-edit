@@ -1,0 +1,42 @@
+{
+ "key": "35528fd9d1ca3db2778e0d95feca473d280c0d67",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 18.393,
+ "sents": [
+  [
+   0.0,
+   2.104,
+   "With your manager's go, connect the key."
+  ],
+  [
+   2.254,
+   6.894,
+   "In the tracker, with the key column blurred, click the store's key cell once, and copy it."
+  ],
+  [
+   7.094,
+   8.581,
+   "Don't zoom in, don't read it."
+  ],
+  [
+   8.731,
+   11.459,
+   "Paste it into SHVR's Connect HouseCall Pro box."
+  ],
+  [
+   11.659,
+   14.835,
+   "A real key is thirty two characters, so check the length."
+  ],
+  [
+   15.035,
+   16.916,
+   "Click Validate, exactly once."
+  ],
+  [
+   17.066,
+   18.393,
+   "Then clear your clipboard."
+  ]
+ ]
+}

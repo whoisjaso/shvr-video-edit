@@ -1,0 +1,32 @@
+{
+ "key": "d2c0becf34fa49407a00081b99052c0e75ea5a78",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 18.494,
+ "sents": [
+  [
+   0.0,
+   4.178,
+   "The most important habit in this job: always check the switcher, top left."
+  ],
+  [
+   4.378,
+   7.919,
+   "The logo, the colour and the name must be the store you're migrating."
+  ],
+  [
+   8.119,
+   11.32,
+   "Check it after every page load and before every save."
+  ],
+  [
+   11.52,
+   14.692,
+   "If it's ever wrong, stop, click nothing, and tell your manager."
+  ],
+  [
+   14.892,
+   18.494,
+   "One wrong click could put one owner's data in another owner's store."
+  ]
+ ]
+}

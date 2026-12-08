@@ -1,0 +1,22 @@
+{
+ "key": "fc2cb2709b9376b8eeb4a2e3239d3eec43a82192",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 8.818,
+ "sents": [
+  [
+   0.0,
+   5.645,
+   "Then the four board counts: new leads, leads in follow-up, open estimates and open jobs."
+  ],
+  [
+   5.845,
+   7.205,
+   "Read them live, on the day."
+  ],
+  [
+   7.355,
+   8.818,
+   "Not yesterday's numbers."
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "key": "92298f9dc3fdefa0fc237ad82cdf56892c1666d9",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 15.743,
+ "sents": [
+  [
+   0.0,
+   1.294,
+   "Then the owner's-eye check."
+  ],
+  [
+   1.444,
+   4.526,
+   "Tomorrow's calendar in SHVR and in HouseCall Pro."
+  ],
+  [
+   4.726,
+   7.673,
+   "Every appointment, same job, same time, same crew."
+  ],
+  [
+   7.873,
+   12.419,
+   "Mind the time zones: HouseCall Pro shows each job in the store's own zone."
+  ],
+  [
+   12.619,
+   15.743,
+   "If tomorrow matches, the owner's morning feels normal."
+  ]
+ ]
+}

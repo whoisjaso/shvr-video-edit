@@ -1,0 +1,32 @@
+{
+ "key": "48ba4477e115e1f37b3deccada607b0ae7ef102b",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 16.973,
+ "sents": [
+  [
+   0.0,
+   4.716,
+   "At noon on the Port date, check the row, check the switcher, and get your manager's go."
+  ],
+  [
+   4.916,
+   8.854,
+   "Take the live HouseCall Pro counts and open balance one more time."
+  ],
+  [
+   9.054,
+   12.07,
+   "Then click Start migration on the HouseCall Pro card."
+  ],
+  [
+   12.27,
+   15.765,
+   "If the wizard jumps straight to Import, a run is already live."
+  ],
+  [
+   15.965,
+   16.973,
+   "Stop, and ask."
+  ]
+ ]
+}

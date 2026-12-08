@@ -1,0 +1,27 @@
+{
+ "key": "1256bc1b47cbe315bd26b57cb5a414f7c62ab332",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 10.716,
+ "sents": [
+  [
+   0.0,
+   4.225,
+   "When it's all proven, before six, and your manager says so, update the tracker."
+  ],
+  [
+   4.425,
+   6.199,
+   "Go Live Migration, to Complete."
+  ],
+  [
+   6.348,
+   8.502,
+   "Final Data Transfer Done, to Yes."
+  ],
+  [
+   8.652,
+   10.716,
+   "And a note with the time and the run counts."
+  ]
+ ]
+}

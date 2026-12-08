@@ -1,0 +1,23 @@
+{
+  "brand": "SHVR",
+  "brand_kit": "shvr",
+  "title": "How to <task>",
+  "subtitle": "from <where they start>",
+  "audience": "<role> (made for <first person> first)",
+  "problem": "<what they see, what they're stuck on, what done looks like>",
+  "intro_say": "Here's how to <task> <from ...>. It takes <N> quick steps.",
+  "outro": {"title": "The <thing> is <done>.", "line": "<what is now true in their world>"},
+  "music": "discover.mp3",
+  "recolor_highlights": true,
+  "steps": [
+    {"frame": "source/step1.png", "title": "<Verb the exact button>",
+     "text": "<Where it is. What happens after.>",
+     "say": "<Same, spoken, warmer. Numbers as people say them.>",
+     "body": [0, 0, 1280, 860], "targets": [{"box": [0, 0, 100, 60], "at": 1.5}]}
+  ],
+  "privacy": [
+    {"step": 1, "box": [0, 0, 10, 10], "why": "<customer name | staff name | dollar total ...>"}
+  ],
+  "privacy_notes": "<what was blurred, what was checked, date>",
+  "review": {"jason_watched": false, "sent_to_franchise_owner": false}
+}

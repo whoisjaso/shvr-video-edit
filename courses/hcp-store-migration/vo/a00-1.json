@@ -1,0 +1,27 @@
+{
+ "key": "e12dc8424db651705dd87747cb30a79944debad8",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 15.333,
+ "sents": [
+  [
+   0.0,
+   7.083,
+   "Every store you move into SHVR belongs to a real person, someone who built a painting business one customer at a time."
+  ],
+  [
+   7.283,
+   10.16,
+   "When they hand us their records, they hand us their trust."
+  ],
+  [
+   10.36,
+   14.228,
+   "Your job: move everything with care, prove it matches, and never guess."
+  ],
+  [
+   14.428,
+   15.333,
+   "You've got this."
+  ]
+ ]
+}

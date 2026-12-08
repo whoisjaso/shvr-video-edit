@@ -1,0 +1,32 @@
+{
+ "key": "399e9365ce433cb4be0b217208b882bc7618e4da",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 12.363,
+ "sents": [
+  [
+   0.0,
+   2.3,
+   "Then tomorrow's calendar in both places."
+  ],
+  [
+   2.45,
+   5.789,
+   "If tomorrow's appointments match, the owner feels right at home."
+  ],
+  [
+   5.989,
+   8.725,
+   "Anything that doesn't, you flag by record number."
+  ],
+  [
+   8.925,
+   10.218,
+   "Never invent a number."
+  ],
+  [
+   10.368,
+   12.363,
+   "Until it's proven, nothing is done."
+  ]
+ ]
+}

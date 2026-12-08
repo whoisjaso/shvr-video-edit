@@ -1,0 +1,22 @@
+{
+ "key": "d05829a097a5dabe340925d33c7f135728f29afd",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 7.286,
+ "sents": [
+  [
+   0.0,
+   1.994,
+   "Then draft a short message for the owner."
+  ],
+  [
+   2.194,
+   4.528,
+   "Good news first, then the flags, by number."
+  ],
+  [
+   4.728,
+   7.286,
+   "Your manager approves it before anything is sent."
+  ]
+ ]
+}

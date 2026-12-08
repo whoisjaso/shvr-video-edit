@@ -1,0 +1,62 @@
+{
+ "key": "9610a0983b0ee012ec4a66a0aec41cc3ebc8e574",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 13.474,
+ "sents": [
+  [
+   0.0,
+   0.902,
+   "Your checklist."
+  ],
+  [
+   1.052,
+   1.91,
+   "Right store."
+  ],
+  [
+   2.06,
+   2.964,
+   "Live numbers."
+  ],
+  [
+   3.114,
+   4.109,
+   "Every row mapped."
+  ],
+  [
+   4.259,
+   5.767,
+   "Every stop line proven."
+  ],
+  [
+   5.917,
+   6.861,
+   "Import once."
+  ],
+  [
+   7.011,
+   8.263,
+   "Job costs match."
+  ],
+  [
+   8.413,
+   9.605,
+   "Counts and money match."
+  ],
+  [
+   9.755,
+   11.339,
+   "Tomorrow's schedule matches."
+  ],
+  [
+   11.489,
+   12.516,
+   "Flag what's left."
+  ],
+  [
+   12.666,
+   13.474,
+   "Never guess."
+  ]
+ ]
+}

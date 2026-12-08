@@ -1,0 +1,32 @@
+{
+ "key": "259205c04571d539d7b7a5ff1c8bbb20ec266adf",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 10.819,
+ "sents": [
+  [
+   0.0,
+   2.081,
+   "Step seven, Preview, your last look."
+  ],
+  [
+   2.231,
+   3.455,
+   "Nothing is written yet."
+  ],
+  [
+   3.605,
+   4.939,
+   "Go through every page."
+  ],
+  [
+   5.089,
+   6.666,
+   "The totals should match Compare."
+  ],
+  [
+   6.816,
+   10.819,
+   "Check how archived records land, and that no card numbers come over."
+  ]
+ ]
+}

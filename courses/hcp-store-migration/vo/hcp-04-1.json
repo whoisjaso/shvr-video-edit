@@ -1,0 +1,37 @@
+{
+ "key": "ef5bd175f91250c5b9e56ed6579ef9882cfccf23",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 17.488,
+ "sents": [
+  [
+   0.0,
+   1.408,
+   "Step three, lead sources."
+  ],
+  [
+   1.558,
+   5.246,
+   "Every way a customer found the store, with a count and a dropdown."
+  ],
+  [
+   5.446,
+   7.857,
+   "Never accept the automatic choices blindly."
+  ],
+  [
+   8.057,
+   9.069,
+   "Go row by row."
+  ],
+  [
+   9.219,
+   13.086,
+   "Every row that says Decide gets the answer your manager approved."
+  ],
+  [
+   13.286,
+   17.488,
+   "Check the automatic matches too, and only change one if it's clearly wrong."
+  ]
+ ]
+}

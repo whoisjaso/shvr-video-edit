@@ -1,0 +1,37 @@
+{
+ "key": "0d7f0ac6028975f03b8d847cc9a777e4da811107",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 14.932,
+ "sents": [
+  [
+   0.0,
+   4.849,
+   "To find the day, open the tracker, find the store's row, and read the Port Switchover Date."
+  ],
+  [
+   5.049,
+   6.656,
+   "That's the day the delta runs."
+  ],
+  [
+   6.806,
+   7.923,
+   "Then check the row."
+  ],
+  [
+   8.073,
+   10.294,
+   "Initial Migration Status says Complete."
+  ],
+  [
+   10.444,
+   12.667,
+   "Go Live Migration says Not Started."
+  ],
+  [
+   12.817,
+   14.932,
+   "And Final Data Transfer Done says No."
+  ]
+ ]
+}

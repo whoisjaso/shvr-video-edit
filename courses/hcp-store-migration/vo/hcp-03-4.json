@@ -1,0 +1,32 @@
+{
+ "key": "abbc095974f8f0ad88c599246a7b11ab8b0dabf6",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 14.177,
+ "sents": [
+  [
+   0.0,
+   1.587,
+   "Click Start migration, once."
+  ],
+  [
+   1.737,
+   4.641,
+   "Step one: HouseCall Pro, pulled through the API."
+  ],
+  [
+   4.841,
+   6.513,
+   "Confirm the company name again."
+  ],
+  [
+   6.663,
+   12.693,
+   "Step two, Options: leave the date empty so everything comes over, and keep Bring over the price book on."
+  ],
+  [
+   12.893,
+   14.177,
+   "Then click Next, once."
+  ]
+ ]
+}

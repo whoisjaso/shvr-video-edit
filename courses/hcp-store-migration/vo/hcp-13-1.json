@@ -1,0 +1,37 @@
+{
+ "key": "f1d5e1a52c504a69da8a58995c4396e66acdd6bc",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 25.888,
+ "sents": [
+  [
+   0.0,
+   3.196,
+   "Now the delta backtest, against live HouseCall Pro."
+  ],
+  [
+   3.396,
+   8.419,
+   "New records: what HouseCall Pro created after the cutoff equals what SHVR calls new."
+  ],
+  [
+   8.619,
+   11.02,
+   "Open five, and compare them line by line."
+  ],
+  [
+   11.22,
+   14.57,
+   "Nothing doubled: search by ID, and by name and phone."
+  ],
+  [
+   14.77,
+   18.364,
+   "Walk your changes list, and mark each record, matches or doesn't."
+  ],
+  [
+   18.564,
+   25.888,
+   "Then counts, money to the penny, including pending bank payments, job costs, the price book, photos, the run times, and nothing sent."
+  ]
+ ]
+}

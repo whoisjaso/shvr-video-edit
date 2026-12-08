@@ -1,0 +1,22 @@
+{
+ "key": "8e8cd8707f3e1490ed31ab72ca0466a940d96ab7",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 8.756,
+ "sents": [
+  [
+   0.0,
+   3.618,
+   "The card now says Connected, with the HouseCall Pro company name."
+  ],
+  [
+   3.818,
+   6.932,
+   "That name has to match the tracker's account name for this store."
+  ],
+  [
+   7.132,
+   8.756,
+   "If it doesn't, stop right there."
+  ]
+ ]
+}

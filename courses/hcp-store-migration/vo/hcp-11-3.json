@@ -1,0 +1,27 @@
+{
+ "key": "778745c3ca7decdf56a6a8623f68741b296c0c5e",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 13.646,
+ "sents": [
+  [
+   0.0,
+   3.05,
+   "Then build your list from live HouseCall Pro, view only."
+  ],
+  [
+   3.25,
+   7.602,
+   "Everything new since the cutoff, and every older record that changed after it."
+  ],
+  [
+   7.802,
+   10.422,
+   "Counts and record numbers only, never names."
+  ],
+  [
+   10.622,
+   13.646,
+   "Take the baseline counts and open balance again, too."
+  ]
+ ]
+}

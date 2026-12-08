@@ -1,0 +1,12 @@
+{
+  "brand_kit": "shvr",
+  "font": "per brand: brand/<slug>/theme.json fonts (hero, heading, body, label); files fetched by standard/fetch_assets.sh",
+  "voice": {"provider": "elevenlabs", "voice_id": "nPczCjzI2devNBz1zQrb", "name": "Brian (deep, resonant, comforting, American; chosen by Jason 2026-12-02)", "model_id": "eleven_multilingual_v2",
+            "settings": {"stability": 0.5, "similarity_boost": 0.8, "style": 0.2, "use_speaker_boost": true}},
+  "sfx_db": {"click": -8, "step_whoosh": -13, "zoom_in": -17, "zoom_out": -20, "text_in": -19, "badge_pop": -16, "intro_swell": -12, "logo_hit": -11, "done_chime": -9,
+             "warn_tone": -15, "type_soft": -18, "clock_tick_bed": -26},
+  "music_db": -18,
+  "lufs": -16,
+  "fps": 60,
+  "formats": {"16x9": [1920, 1080], "9x16": [1080, 1920]}
+}

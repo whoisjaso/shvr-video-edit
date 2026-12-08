@@ -1,0 +1,22 @@
+{
+ "key": "6e9a3d5cd73ff1a49bc0239b75db559e56c422e8",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 12.178,
+ "sents": [
+  [
+   0.0,
+   5.056,
+   "The day before, open the store's Import runs, and note when the first import finished."
+  ],
+  [
+   5.256,
+   6.305,
+   "That's your cutoff."
+  ],
+  [
+   6.455,
+   12.178,
+   "Go a little earlier, as a safety window, because records edited during the first run might have been missed."
+  ]
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "key": "8c54ff1238713fd5153e969b837cfe703b0964e3",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 3.657,
+ "sents": [
+  [
+   0.0,
+   2.23,
+   "And never press Escape inside the wizard."
+  ],
+  [
+   2.43,
+   3.657,
+   "It closes the window."
+  ]
+ ]
+}

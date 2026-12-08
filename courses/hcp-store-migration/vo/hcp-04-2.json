@@ -1,0 +1,32 @@
+{
+ "key": "ace3821a2410611fcf4f77942179734a4978531e",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 15.398,
+ "sents": [
+  [
+   0.0,
+   1.956,
+   "Use existing SHVR labels only."
+  ],
+  [
+   2.156,
+   8.893,
+   "If a value is unclear, choose Transfer as a tag, never Ignore, because Ignore throws real data away."
+  ],
+  [
+   9.093,
+   10.961,
+   "Don't use Assign remaining to rush."
+  ],
+  [
+   11.111,
+   13.216,
+   "And keep labels the same across stores."
+  ],
+  [
+   13.366,
+   15.398,
+   "Door to door is Canvassing, everywhere."
+  ]
+ ]
+}

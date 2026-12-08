@@ -1,0 +1,37 @@
+{
+ "key": "580010f9ef11fa09e3fbc3bc9303452e85f3501c",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 18.992,
+ "sents": [
+  [
+   0.0,
+   1.234,
+   "The steps look the same."
+  ],
+  [
+   1.384,
+   5.628,
+   "Only new lead sources need a decision, with the same answers as before."
+  ],
+  [
+   5.828,
+   7.457,
+   "The first difference is Compare."
+  ],
+  [
+   7.607,
+   11.078,
+   "It shows full HouseCall Pro totals, not only the delta."
+  ],
+  [
+   11.278,
+   17.294,
+   "Judge it against your changes list, type the four live board counts, and write the reason around the delta."
+  ],
+  [
+   17.494,
+   18.992,
+   "Your manager overrides."
+  ]
+ ]
+}
