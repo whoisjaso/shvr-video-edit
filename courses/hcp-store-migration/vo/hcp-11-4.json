@@ -1,0 +1,32 @@
+{
+ "key": "9f282078b5c12bc1a32516c2f14c9139a3974b01",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 17.358,
+ "sents": [
+  [
+   0.0,
+   6.321,
+   "Last, look, view only, at whether SHVR has sent anything to customers since the first import."
+  ],
+  [
+   6.661,
+   8.527,
+   "Texts, emails, reminders."
+  ],
+  [
+   8.787,
+   12.325,
+   "If something went out, tell your manager before the delta."
+  ],
+  [
+   12.665,
+   15.703,
+   "And if you find a switch turned on, you report it."
+  ],
+  [
+   16.043,
+   17.358,
+   "You never flip it."
+  ]
+ ]
+}

@@ -9,3 +9,8 @@ standard/voice_auditions/*.mp3
 ads/*/stills/
 ads/*/output/mix*.wav
 ads/*/output/*.video.mp4
+courses/*/vo/*.wav
+courses/*/vo/check/
+courses/*/output/
+courses/*/stills/
+courses/*/source/

@@ -1,0 +1,37 @@
+{
+ "key": "78a74fccf88561299efed05c099daee3459660ce",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 23.142,
+ "sents": [
+  [
+   0.0,
+   1.641,
+   "There are two parts to this."
+  ],
+  [
+   1.901,
+   3.438,
+   "First comes Phase A."
+  ],
+  [
+   3.698,
+   7.454,
+   "That's the initial migration, a full copy of the store."
+  ],
+  [
+   7.794,
+   14.696,
+   "Phase B happens on the store's go-live day: a short delta run that brings over whatever changed."
+  ],
+  [
+   15.036,
+   19.218,
+   "In both, the live HouseCall Pro screen is our source of truth."
+  ],
+  [
+   19.558,
+   23.142,
+   "And here are the eight wizard steps you'll walk through every time."
+  ]
+ ]
+}

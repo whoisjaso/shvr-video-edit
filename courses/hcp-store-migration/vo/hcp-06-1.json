@@ -1,0 +1,42 @@
+{
+ "key": "17a91369d337dc4d37904856d365861e717932c1",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 21.043,
+ "sents": [
+  [
+   0.0,
+   1.436,
+   "Step six, Compare."
+  ],
+  [
+   1.696,
+   3.677,
+   "This is the heart of the job."
+  ],
+  [
+   3.937,
+   10.175,
+   "At the top, it tells you how long ago SHVR pulled the account, and that nothing has been written."
+  ],
+  [
+   10.515,
+   13.703,
+   "Don't click Read again unless your manager asks."
+  ],
+  [
+   14.043,
+   18.092,
+   "Compare lines up HouseCall Pro against what SHVR will show."
+  ],
+  [
+   18.432,
+   19.839,
+   "Most lines match."
+  ],
+  [
+   20.099,
+   21.043,
+   "Some won't."
+  ]
+ ]
+}

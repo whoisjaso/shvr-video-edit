@@ -1,0 +1,27 @@
+{
+ "key": "e814033d285c2e982dadea4043b1f873a35cf9a2",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 15.143,
+ "sents": [
+  [
+   0.0,
+   5.197,
+   "When your manager says go for this store, check the switcher, and click Import, once."
+  ],
+  [
+   5.537,
+   6.822,
+   "Then be patient."
+  ],
+  [
+   7.082,
+   11.104,
+   "Photos and attachments come last, and they can take hours."
+  ],
+  [
+   11.444,
+   15.143,
+   "The run says Running until they finish, and that's normal."
+  ]
+ ]
+}

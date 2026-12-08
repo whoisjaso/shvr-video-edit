@@ -1,0 +1,52 @@
+{
+ "key": "0b05d1be9e508185760622d5d3eefc6b7bfb4a8e",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 20.12,
+ "sents": [
+  [
+   0.0,
+   1.679,
+   "Counts for every object."
+  ],
+  [
+   1.939,
+   5.257,
+   "The open balance, to the penny, invoice by invoice."
+  ],
+  [
+   5.597,
+   6.578,
+   "Statuses."
+  ],
+  [
+   6.838,
+   8.045,
+   "Job costs."
+  ],
+  [
+   8.305,
+   10.119,
+   "The price book, placed once."
+  ],
+  [
+   10.379,
+   12.183,
+   "Photos, notes and tags."
+  ],
+  [
+   12.443,
+   14.355,
+   "Spot checks, on ten of each."
+  ],
+  [
+   14.615,
+   17.632,
+   "Every rejected record, traced by its number."
+  ],
+  [
+   17.972,
+   20.12,
+   "And the run's start and finish times."
+  ]
+ ]
+}

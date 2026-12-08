@@ -1,0 +1,32 @@
+{
+ "key": "765fe8a93c4fe25b0063ce7db80b108b53ef9d3a",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 15.438,
+ "sents": [
+  [
+   0.0,
+   2.382,
+   "After the import, place the price book."
+  ],
+  [
+   2.722,
+   4.647,
+   "Click Place the price book again."
+  ],
+  [
+   4.907,
+   9.795,
+   "When it finishes reading, click Place the price book, and Copy, until it's done."
+  ],
+  [
+   10.135,
+   13.261,
+   "If the again button isn't offered, don't hunt for it."
+  ],
+  [
+   13.601,
+   15.438,
+   "Note it, and tell your manager."
+  ]
+ ]
+}

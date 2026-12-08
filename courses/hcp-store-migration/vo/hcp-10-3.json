@@ -1,0 +1,17 @@
+{
+ "key": "d02c3d5a22aae490c27049c8d15c79c4a7633c9b",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 5.269,
+ "sents": [
+  [
+   0.0,
+   1.842,
+   "Put that date in your plan now."
+  ],
+  [
+   2.102,
+   5.269,
+   "You'll prepare the day before, and run it on the day."
+  ]
+ ]
+}

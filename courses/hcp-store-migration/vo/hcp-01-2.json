@@ -1,0 +1,32 @@
+{
+ "key": "0491025bf74484bd8b2debbfab3c916540e0ea29",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 17.281,
+ "sents": [
+  [
+   0.0,
+   1.443,
+   "Now look at this column."
+  ],
+  [
+   1.703,
+   3.745,
+   "The HCP API key."
+  ],
+  [
+   4.005,
+   5.765,
+   "It stays blurred, always."
+  ],
+  [
+   6.025,
+   10.871,
+   "You never read it, never type it, and never paste it into a chat or a file."
+  ],
+  [
+   11.211,
+   17.281,
+   "The only thing you'll ever do with it is copy it with one click, and we'll show you that in a moment."
+  ]
+ ]
+}

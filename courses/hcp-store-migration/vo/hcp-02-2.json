@@ -1,0 +1,27 @@
+{
+ "key": "70cf5cf7d380f5cf6b4d3495f315a22dc4d87281",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 15.047,
+ "sents": [
+  [
+   0.0,
+   6.729,
+   "Then the four board counts: new leads, leads in follow-up, open estimates and open jobs."
+  ],
+  [
+   7.069,
+   8.727,
+   "Read them live, on the day."
+  ],
+  [
+   8.987,
+   10.65,
+   "Not yesterday's numbers."
+  ],
+  [
+   10.91,
+   15.047,
+   "HouseCall Pro keeps moving, so your numbers have to move with it."
+  ]
+ ]
+}

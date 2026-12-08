@@ -1,0 +1,22 @@
+{
+ "key": "564f06d1bd48092966a84f4cd6bfab1ec749f387",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 6.566,
+ "sents": [
+  [
+   0.0,
+   1.922,
+   "One habit to build right now."
+  ],
+  [
+   2.182,
+   4.789,
+   "Never press Escape inside the wizard."
+  ],
+  [
+   5.049,
+   6.566,
+   "It closes the window."
+  ]
+ ]
+}

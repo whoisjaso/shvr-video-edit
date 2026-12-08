@@ -1,0 +1,42 @@
+{
+ "key": "4d9561d7d4fe04e7db1c4047d324a62820c81007",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 24.237,
+ "sents": [
+  [
+   0.0,
+   4.802,
+   "Step four, statuses, in three sections: leads, estimates and jobs."
+  ],
+  [
+   5.142,
+   7.405,
+   "Always choose an existing column."
+  ],
+  [
+   7.665,
+   9.139,
+   "Never add a new one."
+  ],
+  [
+   9.399,
+   17.159,
+   "Our standing rule: expired estimates, and estimates on cancelled work with no decision, land as Declined."
+  ],
+  [
+   17.499,
+   21.584,
+   "You may see two warnings about records that disagree with themselves."
+  ],
+  [
+   21.924,
+   22.845,
+   "Note them."
+  ],
+  [
+   23.105,
+   24.237,
+   "They don't block you."
+  ]
+ ]
+}

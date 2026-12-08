@@ -1,0 +1,27 @@
+{
+ "key": "98b4917a9e062d4fe0c34178733a10996c02c978",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 16.229,
+ "sents": [
+  [
+   0.0,
+   8.944,
+   "If you ever see the message, the price book could not be read, don't panic, and don't close the wizard, even though the message tells you to."
+  ],
+  [
+   9.284,
+   11.785,
+   "Click Back, then Next, and wait a moment."
+  ],
+  [
+   12.125,
+   13.409,
+   "The table loads."
+  ],
+  [
+   13.669,
+   16.229,
+   "Closing the wizard could lose your answers."
+  ]
+ ]
+}

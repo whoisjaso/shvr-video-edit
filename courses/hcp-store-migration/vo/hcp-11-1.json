@@ -1,0 +1,32 @@
+{
+ "key": "c863802c899ceb5be6caa41f727729810e7af41b",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 21.337,
+ "sents": [
+  [
+   0.0,
+   2.143,
+   "Here's what makes the delta different."
+  ],
+  [
+   2.403,
+   8.089,
+   "SHVR matches records by their HouseCall Pro ID, and skips the ones it already has."
+  ],
+  [
+   8.429,
+   9.839,
+   "New records come in."
+  ],
+  [
+   10.099,
+   18.359,
+   "But changes to older records, like a status move, a payment on an old invoice, or a void, won't show up on their own."
+  ],
+  [
+   18.699,
+   21.337,
+   "That's why you build a changes list first."
+  ]
+ ]
+}

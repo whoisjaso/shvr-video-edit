@@ -1,0 +1,37 @@
+{
+ "key": "0d1f5e5880c31082bfbd59644af40b55896417e5",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 22.794,
+ "sents": [
+  [
+   0.0,
+   1.946,
+   "Click Start migration, once."
+  ],
+  [
+   2.206,
+   6.573,
+   "Step one: HouseCall Pro is chosen, pulled through the API."
+  ],
+  [
+   6.913,
+   9.518,
+   "Confirm the company name one more time."
+  ],
+  [
+   9.778,
+   17.615,
+   "Step two, Options: leave the date empty so everything comes over, and keep Bring over the price book switched on."
+  ],
+  [
+   17.955,
+   19.507,
+   "Then click Next, once."
+  ],
+  [
+   19.767,
+   22.794,
+   "You'll see SHVR reading the HouseCall Pro account."
+  ]
+ ]
+}

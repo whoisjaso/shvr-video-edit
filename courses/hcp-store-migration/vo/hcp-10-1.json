@@ -1,0 +1,27 @@
+{
+ "key": "55bd66a29d9fc3d5bff5c7ccb25731afe4475d26",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 16.45,
+ "sents": [
+  [
+   0.0,
+   6.315,
+   "The store is in SHVR now, but the owner keeps working in HouseCall Pro until go-live day."
+  ],
+  [
+   6.655,
+   9.253,
+   "New customers, new jobs, new payments."
+  ],
+  [
+   9.513,
+   14.13,
+   "So on go-live day, we run one more import: the Go-Live delta."
+  ],
+  [
+   14.47,
+   16.45,
+   "It brings over only what's new."
+  ]
+ ]
+}

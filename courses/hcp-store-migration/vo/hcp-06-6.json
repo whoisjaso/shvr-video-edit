@@ -1,0 +1,17 @@
+{
+ "key": "ffe377aa23722f0f497a10ed70673129e56bb560",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 7.989,
+ "sents": [
+  [
+   0.0,
+   3.622,
+   "And if any line says Unexplained, you can't override."
+  ],
+  [
+   3.962,
+   7.989,
+   "Stop, and take it to your manager with proof from HouseCall Pro."
+  ]
+ ]
+}

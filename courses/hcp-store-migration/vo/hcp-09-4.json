@@ -1,0 +1,22 @@
+{
+ "key": "34ec3f2056bc3419ff2ebd08f36b38b169a99c07",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 10.063,
+ "sents": [
+  [
+   0.0,
+   7.109,
+   "One known gap on every HouseCall Pro store: marketing text opt-outs don't come over through the API."
+  ],
+  [
+   7.449,
+   8.456,
+   "Report it."
+  ],
+  [
+   8.716,
+   10.063,
+   "Don't try to fix it."
+  ]
+ ]
+}

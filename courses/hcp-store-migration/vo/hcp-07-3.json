@@ -1,0 +1,32 @@
+{
+ "key": "2945e472e0aa8e6f5a41f9c9b5ca22f7af2897b4",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 16.969,
+ "sents": [
+  [
+   0.0,
+   3.614,
+   "While it runs, don't reload, don't Undo, and don't retry."
+  ],
+  [
+   3.954,
+   7.374,
+   "Write down the count and the time every thirty minutes."
+  ],
+  [
+   7.714,
+   12.958,
+   "If the wizard ever closes, go back to the Apps page and click Start migration."
+  ],
+  [
+   13.298,
+   15.056,
+   "It reopens the same run."
+  ],
+  [
+   15.316,
+   16.969,
+   "Never start a second pull."
+  ]
+ ]
+}

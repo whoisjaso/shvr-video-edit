@@ -1,0 +1,37 @@
+{
+ "key": "9d0ab443d0c8f697be022e528fd94fafe74d42f3",
+ "engine": "kokoro:am_michael:0.94",
+ "dur": 21.132,
+ "sents": [
+  [
+   0.0,
+   2.208,
+   "Every line that's off has a cause."
+  ],
+  [
+   2.468,
+   4.371,
+   "Mapping means our own answers."
+  ],
+  [
+   4.631,
+   7.77,
+   "Importer means SHVR leaves it behind on purpose."
+  ],
+  [
+   8.11,
+   11.193,
+   "Definition means the two sides count differently."
+  ],
+  [
+   11.533,
+   17.746,
+   "And real data is a true difference, usually money, and it has to reconcile to the penny."
+  ],
+  [
+   18.086,
+   21.132,
+   "Your job is to understand every single one."
+  ]
+ ]
+}
