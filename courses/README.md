@@ -44,6 +44,12 @@ Takes, outputs, stills and voice WAVs stay out of git (`.gitignore`).
 | `flow`, `split` | cause and effect, or two lists | `items`; `left` / `right` |
 | `calendar`, `dial`, `message` | the go-live day, the noon to 6 PM clock, the owner draft typing | `items` (dial), `text` (message) |
 
+## Pacing and marks
+The voice runs at speed 1.18 with short sentence gaps (0.15 to 0.26 s); scenes hold 0.35 s after the voice, chapter cards 1.6 s.
+Screen cards push in slowly (4.5%, toward the focus column). Real marks show where the work happens: the browser bar carries the
+system's icon, side-by-side panels carry the Housecall Pro and SHVR logos, every chapter card lists "Work in" with the systems its
+screens use, and the open draws Housecall Pro into SHVR. The store on the open and close wears the That 1 Painter mark.
+
 ## Sounds
 Every beat has one (STANDARD.md section 6): `step_whoosh` between scenes, `text_in` or `badge_pop` per element, `warn_tone` on a
 caution, `click` on wizard dots, `type_soft` while text types, `clock_tick_bed` under the clock, `done_chime` only at the end of a phase.

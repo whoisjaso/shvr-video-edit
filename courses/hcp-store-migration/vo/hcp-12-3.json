@@ -1,22 +1,22 @@
 {
- "key": "4a2cc760cbee24edc5ad7ed1b04535aaa8ccf020",
- "engine": "kokoro:am_michael:0.94",
- "dur": 11.16,
+ "key": "14063c86a73b4463f9f47ccd112767683f616dd6",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 7.786,
  "sents": [
   [
    0.0,
-   1.852,
+   1.611,
    "The second difference is Preview."
   ],
   [
-   2.112,
-   6.851,
-   "You should see mostly, already in SHVR, and a small number of new records."
+   1.761,
+   5.069,
+   "You should see mostly, already in SHVR, and a few new records."
   ],
   [
-   7.191,
-   11.16,
-   "If it looks like a full re-import, stop, and ask your manager."
+   5.269,
+   7.786,
+   "If it looks like a full re-import, stop, and ask."
   ]
  ]
 }

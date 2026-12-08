@@ -1,37 +1,37 @@
 {
- "key": "7b2a410c191a350886f6ec21c3fd405eb1a6638f",
- "engine": "kokoro:am_michael:0.94",
- "dur": 21.504,
+ "key": "a5eb82124563f0d024650669978c459d7aa522d8",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 16.908,
  "sents": [
   [
    0.0,
-   3.969,
-   "Before you start, check whether this owner has more than one store."
+   2.626,
+   "Next, check whether this owner has more than one store."
   ],
   [
-   4.309,
-   6.57,
+   2.826,
+   4.805,
    "Search the switcher by the owner's name."
   ],
   [
-   6.83,
-   11.863,
+   4.955,
+   9.23,
    "If two of their stores carry the same key, they share one HouseCall Pro account."
   ],
   [
-   12.203,
-   13.614,
+   9.43,
+   10.604,
    "That's a parent account."
   ],
   [
-   13.874,
-   16.792,
+   10.754,
+   13.226,
    "Compare the keys quietly, never on screen."
   ],
   [
-   17.132,
-   21.504,
-   "If they match, stop here, and use the parent account video instead."
+   13.426,
+   16.908,
+   "If they match, stop, and use the parent account video instead."
   ]
  ]
 }

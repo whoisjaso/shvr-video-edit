@@ -1,22 +1,22 @@
 {
- "key": "dad349a5abb37b05e73dd11ac0dbb3ea920a4bf4",
- "engine": "kokoro:am_michael:0.94",
- "dur": 15.836,
+ "key": "6e9a3d5cd73ff1a49bc0239b75db559e56c422e8",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 12.178,
  "sents": [
   [
    0.0,
-   6.349,
-   "The day before, open the store's Import runs, and write down when the first import finished."
+   5.056,
+   "The day before, open the store's Import runs, and note when the first import finished."
   ],
   [
-   6.689,
-   8.387,
-   "That time is your cutoff."
+   5.256,
+   6.305,
+   "That's your cutoff."
   ],
   [
-   8.647,
-   15.836,
-   "Go a little earlier than it, as a safety window, because records edited during the first run might have been missed."
+   6.455,
+   12.178,
+   "Go a little earlier, as a safety window, because records edited during the first run might have been missed."
   ]
  ]
 }

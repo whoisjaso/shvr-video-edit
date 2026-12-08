@@ -1,22 +1,22 @@
 {
- "key": "c4ba4f9f717d96500fe4ff0e034ccf5693c0df24",
- "engine": "kokoro:am_michael:0.94",
- "dur": 8.109,
+ "key": "8e2f0ece5ff601c0703239aeb67af6917c5d871a",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 6.197,
  "sents": [
   [
    0.0,
-   1.557,
+   1.299,
    "You don't press Go live."
   ],
   [
-   1.817,
-   3.495,
+   1.449,
+   2.832,
    "That's your manager's button."
   ],
   [
-   3.755,
-   8.109,
-   "The same goes for the lead switchover, and anything you'd tell an owner."
+   2.982,
+   6.197,
+   "Same for the lead switchover, and anything you'd tell an owner."
   ]
  ]
 }

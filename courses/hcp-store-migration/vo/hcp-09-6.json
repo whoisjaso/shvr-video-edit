@@ -1,51 +1,46 @@
 {
- "key": "4b1fcc515839e64c3653b1276fdaadf1191bac5c",
- "engine": "kokoro:am_michael:0.94",
- "dur": 14.172,
+ "key": "30a74bd2d53a93eaf563002dde409dce749a464e",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 9.679,
  "sents": [
   [
    0.0,
-   1.171,
+   0.961,
    "That's Phase A."
   ],
   [
-   1.431,
-   2.449,
+   1.111,
+   1.969,
    "Right store."
   ],
   [
-   2.709,
-   3.8,
+   2.119,
+   3.023,
    "Live numbers."
   ],
   [
-   4.06,
-   5.334,
+   3.173,
+   4.168,
    "Every row mapped."
   ],
   [
-   5.594,
-   7.272,
+   4.318,
+   5.825,
    "Every stop line proven."
   ],
   [
-   7.532,
-   8.681,
+   5.975,
+   6.92,
    "Import once."
   ],
   [
-   8.941,
-   10.947,
-   "And everything matched to the penny."
+   7.07,
+   8.069,
+   "Matched to the penny."
   ],
   [
-   11.207,
-   12.246,
-   "Take a breath."
-  ],
-  [
-   12.506,
-   14.172,
+   8.219,
+   9.679,
    "Next up, go-live day."
   ]
  ]

@@ -1,36 +1,36 @@
 {
- "key": "39799a7d065db0a278d9ee5e2b55cac1dfafba70",
- "engine": "kokoro:am_michael:0.94",
- "dur": 20.768,
+ "key": "f0ea9eb13d60d92cd4e3957c1a4ce0a212edcc4b",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 16.973,
  "sents": [
   [
    0.0,
-   2.01,
+   1.829,
    "With the go, click Import, once."
   ],
   [
-   2.27,
-   4.141,
+   1.979,
+   3.637,
    "The result shows new and skipped."
   ],
   [
-   4.401,
-   9.036,
-   "The skipped ones are the first import's records, and that's exactly right."
+   3.787,
+   7.306,
+   "The skipped ones are the first import's records, exactly right."
   ],
   [
-   9.376,
-   14.067,
+   7.506,
+   11.523,
    "Write every number down, and trace any rejected record by its number."
   ],
   [
-   14.407,
-   18.719,
+   11.723,
+   15.349,
    "Then place the price book again, and export the job costs again."
   ],
   [
-   19.059,
-   20.768,
+   15.549,
+   16.973,
    "The total should still tie."
   ]
  ]

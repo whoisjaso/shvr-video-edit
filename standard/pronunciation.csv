@@ -18,3 +18,4 @@ Phase A,"Phase A is the initial migration",the letter A (ay) after a name,/fˈe�
 API,"the HCP API key",letters A P I,/ˌeɪpˌiːˈaɪ/,API (leave as is),A P I,2026-12-08,"Write API plainly for Kokoro; the spaced respelling ""A P I"" made it say ɐ pˈiː ˈaɪ."
 CSVs,"three CSVs",letters C S V plural,/sˌiːˌɛsvˈiːz/,CSVs (leave as is),C S Vs,2026-12-08,"Kokoro says the plain spelling right; ""C S Vs"" came out as vee-ess."
 upload,"upload three files",verb (up-LOAD),/ʌplˈoʊd/,[upload](/ʌplˈoʊd/),up-load,2026-12-08,"Kokoro gave the noun stress ˈʌploʊd. Found by the phoneme scan."
+price,"price book (s before b)",the s stays unvoiced (price not prize),/pɹˈaɪs/,[price](/pɹˈaɪss/) before b,price,2026-12-08,"Kokoro voices the s into the b of book, so it sounds like prize book. Whisper heard prize in every price book at speed 1.12 and 1.18; doubling the s (pɹˈaɪss) fixed it with no pause. A comma also fixes it but adds a gap."

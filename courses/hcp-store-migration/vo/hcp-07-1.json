@@ -1,31 +1,31 @@
 {
- "key": "46bbe6d0ffe2b3fd533aa8a2ca564908eade77f3",
- "engine": "kokoro:am_michael:0.94",
- "dur": 14.622,
+ "key": "259205c04571d539d7b7a5ff1c8bbb20ec266adf",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 10.819,
  "sents": [
   [
    0.0,
-   2.747,
-   "Step seven, Preview, is your last look."
+   2.081,
+   "Step seven, Preview, your last look."
   ],
   [
-   3.007,
-   4.423,
+   2.231,
+   3.455,
    "Nothing is written yet."
   ],
   [
-   4.683,
-   6.239,
+   3.605,
+   4.939,
    "Go through every page."
   ],
   [
-   6.499,
-   9.571,
-   "The totals should match what Compare said SHVR will show."
+   5.089,
+   6.666,
+   "The totals should match Compare."
   ],
   [
-   9.911,
-   14.622,
+   6.816,
+   10.819,
    "Check how archived records land, and that no card numbers come over."
   ]
  ]

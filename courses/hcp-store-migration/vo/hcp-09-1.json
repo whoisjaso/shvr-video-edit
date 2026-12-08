@@ -1,22 +1,22 @@
 {
- "key": "065f3a69ea3e1aa278261b5b55c5d76872a0967b",
- "engine": "kokoro:am_michael:0.94",
- "dur": 10.829,
+ "key": "3e819146e2d31e7ae44bc743480447b097c771ec",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 8.541,
  "sents": [
   [
    0.0,
-   2.457,
+   2.045,
    "Now the part that earns the owner's trust."
   ],
   [
-   2.797,
-   3.871,
+   2.245,
+   3.1,
    "The backtest."
   ],
   [
-   4.131,
-   10.829,
-   "Put HouseCall Pro and SHVR side by side, and check against the live screen, never your memory."
+   3.25,
+   8.541,
+   "HouseCall Pro and SHVR side by side, checked against the live screen, never your memory."
   ]
  ]
 }

@@ -1,32 +1,32 @@
 {
- "key": "418f52cc8992bce18c69573f65052a40cf249797",
- "engine": "kokoro:am_michael:0.94",
- "dur": 26.628,
+ "key": "99a48605f494621c217e739bf93e12e3a63df32b",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 20.598,
  "sents": [
   [
    0.0,
-   5.008,
-   "You can override only when every stop line is identified and proven."
+   3.813,
+   "Override only when every stop line is identified and proven."
   ],
   [
-   5.348,
-   14.943,
-   "Write the reason in plain, full sentences, one short paragraph per cause: what the line is, the count, why it's off, and whose rule it is."
+   4.013,
+   11.231,
+   "Write the reason in plain, full sentences, one short paragraph per cause: the line, the count, why it's off, and whose rule it is."
   ],
   [
-   15.283,
-   18.738,
+   11.431,
+   14.28,
    "A saved reason can't be edited, so check it first."
   ],
   [
-   19.078,
-   21.836,
+   14.48,
+   16.781,
    "Then your manager clicks Override and review."
   ],
   [
-   22.176,
-   26.628,
-   "Rate lines and tiny gaps can be flagged to the owner in your notes."
+   16.981,
+   20.598,
+   "Rate lines and tiny gaps go in your notes, flagged for the owner."
   ]
  ]
 }

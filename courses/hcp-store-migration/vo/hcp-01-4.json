@@ -1,42 +1,32 @@
 {
- "key": "961e1b85f1cebdf6b20418a10f2d49f016c27809",
- "engine": "kokoro:am_michael:0.94",
- "dur": 24.885,
+ "key": "d2c0becf34fa49407a00081b99052c0e75ea5a78",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 18.494,
  "sents": [
   [
    0.0,
-   3.117,
-   "Here's the most important habit in this whole job."
+   4.178,
+   "The most important habit in this job: always check the switcher, top left."
   ],
   [
-   3.457,
-   5.924,
-   "Always check the switcher, top left."
+   4.378,
+   7.919,
+   "The logo, the colour and the name must be the store you're migrating."
   ],
   [
-   6.184,
-   8.71,
-   "Look at the logo, the colour and the name."
+   8.119,
+   11.32,
+   "Check it after every page load and before every save."
   ],
   [
-   9.05,
-   11.158,
-   "It must be the store you're migrating."
+   11.52,
+   14.692,
+   "If it's ever wrong, stop, click nothing, and tell your manager."
   ],
   [
-   11.418,
-   15.1,
-   "Check it after every page load, and before every save."
-  ],
-  [
-   15.44,
-   19.554,
-   "If it's ever wrong, stop, click nothing else, and tell your manager."
-  ],
-  [
-   19.894,
-   24.885,
-   "One wrong click here could put one owner's data into another owner's store."
+   14.892,
+   18.494,
+   "One wrong click could put one owner's data in another owner's store."
   ]
  ]
 }

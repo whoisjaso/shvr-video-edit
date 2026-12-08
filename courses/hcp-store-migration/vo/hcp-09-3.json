@@ -1,27 +1,32 @@
 {
- "key": "273734e56a4391dd4b5e8cd65f4597dc8b24dd32",
- "engine": "kokoro:am_michael:0.94",
- "dur": 15.973,
+ "key": "399e9365ce433cb4be0b217208b882bc7618e4da",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 12.363,
  "sents": [
   [
    0.0,
-   3.085,
-   "Then open tomorrow's calendar in both places."
+   2.3,
+   "Then tomorrow's calendar in both places."
   ],
   [
-   3.425,
-   7.704,
-   "If tomorrow's appointments match, the owner will feel right at home."
+   2.45,
+   5.789,
+   "If tomorrow's appointments match, the owner feels right at home."
   ],
   [
-   8.044,
-   11.536,
-   "Anything that doesn't match, you flag by record number."
+   5.989,
+   8.725,
+   "Anything that doesn't, you flag by record number."
   ],
   [
-   11.876,
-   15.973,
-   "You never invent a number, and nothing is done until you've proved it."
+   8.925,
+   10.218,
+   "Never invent a number."
+  ],
+  [
+   10.368,
+   12.363,
+   "Until it's proven, nothing is done."
   ]
  ]
 }

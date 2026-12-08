@@ -1,31 +1,31 @@
 {
- "key": "996269e41985933a09e0df6891e30fef74ad0010",
- "engine": "kokoro:am_michael:0.94",
- "dur": 22.491,
+ "key": "88dee5745eb89a6b621ee09ea29704b526fa57ce",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 18.419,
  "sents": [
   [
    0.0,
-   4.724,
+   3.909,
    "Then job costs, because HouseCall Pro's API doesn't carry them."
   ],
   [
-   5.064,
-   9.381,
-   "First, check SHVR has no costs already, so you never double them."
+   4.109,
+   7.759,
+   "First check SHVR has no costs already, so you never double them."
   ],
   [
-   9.721,
-   14.886,
+   7.959,
+   12.287,
    "Run the job costing extension for this store, and check the company it shows."
   ],
   [
-   15.226,
-   21.068,
+   12.487,
+   17.412,
    "In Bring In Job Costs, upload three files: jobs, materials and miscellaneous."
   ],
   [
-   21.408,
-   22.491,
+   17.612,
+   18.419,
    "Not the zip."
   ]
  ]

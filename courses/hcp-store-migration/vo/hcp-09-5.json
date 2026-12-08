@@ -1,37 +1,37 @@
 {
- "key": "106ea440e75e5dd14971456c3b4ad6d8e07a8998",
- "engine": "kokoro:am_michael:0.94",
- "dur": 20.089,
+ "key": "0fe6fa3de5303bc54bc41a34dcfefd1921fbbb79",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 16.204,
  "sents": [
   [
    0.0,
-   4.567,
-   "When every box is ticked, and your manager says so, update the tracker."
+   3.858,
+   "When every box is ticked and your manager says so, update the tracker."
   ],
   [
-   4.907,
-   7.497,
+   4.058,
+   6.251,
    "Initial Migration Status, to Complete."
   ],
   [
-   7.757,
-   10.404,
+   6.401,
+   8.483,
    "Initial Data Transfer Done, to Yes."
   ],
   [
-   10.664,
-   14.864,
+   8.633,
+   12.317,
    "And a short, honest note, with no keys and no customer names."
   ],
   [
-   15.204,
-   16.839,
+   12.517,
+   13.846,
    "Then check the cells back."
   ],
   [
-   17.099,
-   20.089,
-   "These few columns are the only place you write."
+   13.996,
+   16.204,
+   "These columns are the only place you write."
   ]
  ]
 }

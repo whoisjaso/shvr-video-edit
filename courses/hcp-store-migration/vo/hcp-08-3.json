@@ -1,26 +1,21 @@
 {
- "key": "4ec1d00686489f654aa45e1ad17205e223b44bf8",
- "engine": "kokoro:am_michael:0.94",
- "dur": 12.811,
+ "key": "bad29e4fbd50e8c0c798b28a4ef59c945c4996fd",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 8.184,
  "sents": [
   [
    0.0,
-   1.696,
-   "The preview has to tie."
+   4.267,
+   "The preview has to tie: HouseCall Pro and SHVR totals off by zero."
   ],
   [
-   1.956,
-   6.312,
-   "The HouseCall Pro total and the SHVR total are off by zero."
+   4.467,
+   6.101,
+   "If not, find out why first."
   ],
   [
-   6.652,
-   10.254,
-   "If they're not, find out why before you go any further."
-  ],
-  [
-   10.594,
-   12.811,
+   6.251,
+   8.184,
    "Then click Bring in changes, once."
   ]
  ]

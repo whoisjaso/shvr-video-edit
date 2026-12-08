@@ -1,41 +1,26 @@
 {
- "key": "ad7f6c6b861f20a70930e55a7c49cf66d9a056e2",
- "engine": "kokoro:am_michael:0.94",
- "dur": 23.134,
+ "key": "e12dc8424db651705dd87747cb30a79944debad8",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 15.333,
  "sents": [
   [
    0.0,
-   3.928,
-   "Every store you move into SHVR belongs to a real person."
+   7.083,
+   "Every store you move into SHVR belongs to a real person, someone who built a painting business one customer at a time."
   ],
   [
-   4.268,
-   8.065,
-   "Someone who built a painting business, one customer at a time."
+   7.283,
+   10.16,
+   "When they hand us their records, they hand us their trust."
   ],
   [
-   8.405,
-   11.925,
-   "When they hand us their records, they're handing us their trust."
+   10.36,
+   14.228,
+   "Your job: move everything with care, prove it matches, and never guess."
   ],
   [
-   12.265,
-   17.701,
-   "Your job is to move everything over with care, prove it matches, and never guess."
-  ],
-  [
-   18.041,
-   20.341,
-   "This video shows you exactly how."
-  ],
-  [
-   20.601,
-   21.769,
-   "Take your time."
-  ],
-  [
-   22.029,
-   23.134,
+   14.428,
+   15.333,
    "You've got this."
   ]
  ]

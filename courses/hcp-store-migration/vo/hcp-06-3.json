@@ -1,36 +1,31 @@
 {
- "key": "c262ae27f55dd2d409cb677f80d80de1b1e2419e",
- "engine": "kokoro:am_michael:0.94",
- "dur": 19.327,
+ "key": "8052f6341062c2e3184a610cd2e80b08b6edffa0",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 13.807,
  "sents": [
   [
    0.0,
-   1.436,
+   1.198,
    "Now the board counts."
   ],
   [
-   1.696,
-   8.988,
+   1.348,
+   7.358,
    "Open HouseCall Pro's boards, take the four numbers live, and type them into From HouseCall Pro's screen."
   ],
   [
-   9.328,
-   11.103,
+   7.558,
+   9.137,
    "Never a placeholder zero."
   ],
   [
-   11.363,
-   13.601,
-   "If you didn't see it, you don't type it."
-  ],
-  [
-   13.861,
-   16.202,
+   9.287,
+   11.343,
    "Never copy from the API column."
   ],
   [
-   16.462,
-   19.327,
+   11.493,
+   13.807,
    "Click Save counts once, and check they stuck."
   ]
  ]

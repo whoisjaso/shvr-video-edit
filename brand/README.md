@@ -15,6 +15,8 @@ checked against screenshots). Logos are the brands' own marks, used here only to
 | garageup | Garage Up | garageup.com | logo_icon.png (254 px, the largest the site serves) | teal #00494B, lime #DBFC54 | Futura Now | Jost |
 | resibrands | ResiBrands | resibrands.com | logo.png (white, tinted to ink on light) | gold #E8B53C, ink #16181D | Space Grotesk, DM Sans | same |
 
+`systems/` holds the marks of the outside tools the training courses name (Housecall Pro, Jobber, Google Sheets); see `systems/NOTICE.md`.
+
 `shvr/site_reference.png` is the shvr.app sign-in page the SHVR kit was matched to; `shvr/app_icon_512.png` is its app icon.
 
 ## theme.json

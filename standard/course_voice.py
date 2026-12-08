@@ -33,10 +33,10 @@ def sentences(t):
         if cur.count("[") == cur.count("]"): out.append(cur); cur = ""
     return out + ([cur] if cur else [])
 def gap_after(s):                                              # breathing room between sentences
-    return 0.42 if s.endswith(("?", "!")) else 0.34 if len(s) > 40 else 0.26
+    return 0.26 if s.endswith(("?", "!")) else 0.2 if len(s) > 40 else 0.15
 def trim(a, pad=0.03):
     i = np.flatnonzero(np.abs(a) > 0.004)
-    return a if len(i) == 0 else a[max(0, i[0] - int(pad * SR)): min(len(a), i[-1] + int(0.12 * SR))]
+    return a if len(i) == 0 else a[max(0, i[0] - int(pad * SR)): min(len(a), i[-1] + int(0.07 * SR))]
 def to48(data, rate):
     p = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(rate), "-ac", "1", "-i", "-", "-ar", str(SR), "-f", "f32le", "-"],
                        input=np.asarray(data, np.float32).tobytes(), capture_output=True, check=True)

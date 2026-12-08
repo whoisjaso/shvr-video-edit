@@ -1,26 +1,26 @@
 {
- "key": "a558ddb1e21796daca29c28ae36e5c3cdc0d6dfc",
- "engine": "kokoro:am_michael:0.94",
- "dur": 15.082,
+ "key": "15b8aed34750b5fe810252e6b4a95c2b37bbae76",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 11.576,
  "sents": [
   [
    0.0,
-   1.435,
+   1.167,
    "This is the tracker."
   ],
   [
-   1.695,
-   3.458,
-   "Every store has one row."
+   1.317,
+   2.454,
+   "One row per store."
   ],
   [
-   3.718,
-   10.045,
-   "Find yours by its brand, its location number and its name, and make sure all three match."
+   2.604,
+   7.276,
+   "Find yours by brand, location number and name, and make sure all three match."
   ],
   [
-   10.385,
-   15.082,
+   7.476,
+   11.576,
    "Find columns by their header name, not their letter, because columns move."
   ]
  ]

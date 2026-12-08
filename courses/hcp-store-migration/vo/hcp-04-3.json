@@ -1,17 +1,17 @@
 {
- "key": "115b3435e04d6128f4cc3cc3a2911ee2559a34f8",
- "engine": "kokoro:am_michael:0.94",
- "dur": 9.405,
+ "key": "ae482bac06104ab5ed9be06815747e6cdeeed3be",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 7.234,
  "sents": [
   [
    0.0,
-   4.589,
-   "When you're done, the counter reads All values assigned, with zero left."
+   3.667,
+   "Done means the counter reads All values assigned, zero left."
   ],
   [
-   4.929,
-   9.405,
-   "Then go back over every row against your notes, before you click Next."
+   3.867,
+   7.234,
+   "Then read every row back against your notes before you click Next."
   ]
  ]
 }

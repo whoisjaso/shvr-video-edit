@@ -1,37 +1,37 @@
 {
- "key": "d6515a7e6049cb6f73c377f9531b32155ca49dba",
- "engine": "kokoro:am_michael:0.94",
- "dur": 24.96,
+ "key": "ef5bd175f91250c5b9e56ed6579ef9882cfccf23",
+ "engine": "kokoro:am_michael:1.18",
+ "dur": 17.488,
  "sents": [
   [
    0.0,
-   1.744,
+   1.408,
    "Step three, lead sources."
   ],
   [
-   2.004,
-   8.703,
-   "SHVR lists every way a customer was recorded as finding the store, with a count and a dropdown."
+   1.558,
+   5.246,
+   "Every way a customer found the store, with a count and a dropdown."
   ],
   [
-   9.043,
-   11.969,
+   5.446,
+   7.857,
    "Never accept the automatic choices blindly."
   ],
   [
-   12.309,
-   13.597,
+   8.057,
+   9.069,
    "Go row by row."
   ],
   [
-   13.857,
-   19.708,
-   "For every row that says Decide, apply the answer your manager approved in your draft."
+   9.219,
+   13.086,
+   "Every row that says Decide gets the answer your manager approved."
   ],
   [
-   20.048,
-   24.96,
-   "Check every automatic match too, and only change one if it's clearly wrong."
+   13.286,
+   17.488,
+   "Check the automatic matches too, and only change one if it's clearly wrong."
   ]
  ]
 }
